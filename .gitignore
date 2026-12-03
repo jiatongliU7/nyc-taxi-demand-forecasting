@@ -1,0 +1,7 @@
+source/
+build/
+__pycache__/
+.ipynb_checkpoints/
+*.part
+*.tmp
+*.parquet

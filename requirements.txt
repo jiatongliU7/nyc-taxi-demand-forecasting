@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2,<4
+pyarrow>=16
+shapely>=2.0
+pyshp>=2.3
+fsspec[http]>=2024.6
+truststore>=0.9
