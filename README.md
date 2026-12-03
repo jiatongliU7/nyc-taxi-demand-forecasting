@@ -21,7 +21,7 @@ Use 2023 for development. The suggested folds validate on July, August, Septembe
 | `*_neighbor_pickups_mean_lag_1h`, `neighbor_count` | Equal-weight prior-hour pickup mean across zones sharing a boundary longer than one foot. Isolated zones have an empty mean and zero neighbors. |
 | `*_dropoffs_lag_1h`, `*_dropoffs_previous_3h` | Trips completed in the destination zone during the previous hour and previous three hours. Duration must be positive and at most six hours. |
 | `*_duration_mean_previous_3h_minutes` | Average duration of eligible trips completed into the destination zone in the previous three hours. A three-hour window helps with sparse zones. Empty when no eligible trip completed. |
-| `temperature_c`, `precipitation_mm`, `precipitation_reported`, `*_observed_utc` | Latest quality-screened Central Park temperature and one-hour precipitation reports strictly before t, at most three hours old. Observation times support audit. Missing precipitation remains null because lack of a report is ambiguous. |
+| `temperature_c`, `precipitation_mm`, `precipitation_reported`, `wind_speed_mps`, `visibility_m`, `*_observed_utc` | Latest quality-screened Central Park temperature, one-hour precipitation, wind speed, and visibility reports strictly before t, at most three hours old. Observation times support audit. Missing precipitation remains null because lack of a report is ambiguous. |
 | `*_target_pickups`, `*_target_log1p_pickups` | Target count and log(1 + count). Service prefixes are `yellow` and `hvfhv`. |
 | `data_role` | 2023 development or 2024 final test. Use as split metadata. |
 
@@ -40,4 +40,4 @@ The download script caches the official yellow taxi files, required timestamp an
 
 - NYC TLC trip data, dictionaries, and taxi-zone maps. https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 - NOAA Global Hourly Integrated Surface Database, Central Park station 72505394728. https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
-- Download URLs are enumerated in `download.py`. Monthly coverage and counts are in `source_quality.csv` and `monthly_quality.csv`, and adjacency is in `zone_neighbors.csv`.
+- Download URLs are listed in `source_manifest.csv`. Monthly coverage and counts are in `source_quality.csv` and `monthly_quality.csv`, and adjacency is in `zone_neighbors.csv`.

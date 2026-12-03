@@ -112,6 +112,12 @@ def weather(root):
     temp = raw.TMP.str.split(",", expand=True)
     raw["temperature_c"] = pd.to_numeric(temp[0], errors="coerce").where(temp[0].ne("+9999") &
                                temp[1].isin(["0", "1", "4", "5"])) / 10
+    wind = raw.WND.str.split(",", expand=True)
+    raw["wind_speed_mps"] = pd.to_numeric(wind[3], errors="coerce").where(
+        wind[3].ne("9999") & wind[4].isin(["0", "1", "4", "5"])) / 10
+    visibility = raw.VIS.str.split(",", expand=True)
+    raw["visibility_m"] = pd.to_numeric(visibility[0], errors="coerce").where(
+        visibility[0].ne("999999") & visibility[1].isin(["0", "1", "4", "5"]))
     precip = []
     for column in ("AA1", "AA2", "AA3", "AA4"):
         if column not in raw:
@@ -122,7 +128,7 @@ def weather(root):
                                   fields[3].isin(["0", "1", "4", "5"])) / 10)
     raw["precipitation_mm"] = pd.concat(precip, axis=1).bfill(axis=1).iloc[:, 0]
     hour_frame = pd.DataFrame({"target_hour_utc": HOURS.tz_convert("UTC").as_unit("us")})
-    for col in ("temperature_c", "precipitation_mm"):
+    for col in ("temperature_c", "precipitation_mm", "wind_speed_mps", "visibility_m"):
         readings = raw.dropna(subset=[col]).groupby("observed_utc", as_index=False)[col].median()
         readings = readings.rename(columns={"observed_utc": f"{col}_observed_utc"})
         hour_frame = pd.merge_asof(hour_frame, readings, left_on="target_hour_utc",
@@ -194,7 +200,9 @@ def main():
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--services", nargs="+", choices=tuple(SERVICES), default=list(SERVICES))
     args = parser.parse_args()
+    services = list(dict.fromkeys(args.services))
     args.output.mkdir(parents=True, exist_ok=True)
     zones = pd.read_csv(args.source / "taxi_zone_lookup.csv")
     zones = zones[zones.Borough.isin(["Manhattan", "Bronx", "Brooklyn", "Queens", "Staten Island"])].sort_values("LocationID")
@@ -203,9 +211,9 @@ def main():
     inverse[ids] = np.arange(len(ids))
     neighbors, edges = adjacency(args.source, ids)
     wx = weather(args.source)
-    jobs = [(month, service) for month in MONTHS for service in SERVICES]
+    jobs = [(month, service) for month in MONTHS for service in services]
     counts = {service: tuple(np.zeros((len(HOURS), len(ids)), dtype=np.int64) for _ in range(3))
-              for service in SERVICES}
+              for service in services}
     all_stats = []
     # Repeated local fall-back hours cannot be resolved from naive vendor timestamps.
     available = ~HOURS.tz_localize(None).duplicated(keep=False)
@@ -217,7 +225,8 @@ def main():
                 full[first:last] += fragment[:last-first]
             all_stats.append(stats)
     holidays = USFederalHolidayCalendar().holidays("2023-01-01", "2024-12-31")
-    output = args.output / "taxi_zone_hour_features.parquet"
+    name = "taxi_zone_hour_features" if len(services) == len(SERVICES) else f"taxi_zone_hour_features_{services[0]}"
+    output = args.output / f"{name}.parquet"
     writer = None
     previous_schema = None
     verification = []
@@ -232,10 +241,12 @@ def main():
                 writer = pq.ParquetWriter(output.with_suffix(".tmp"), previous_schema, compression="zstd")
             writer.write_table(batch.cast(previous_schema))
             verification.append({"month": str(month), "rows": len(data),
-                **{f"{s}_target_pickup_sum": int(data[f"{s}_target_pickups"].sum()) for s in SERVICES},
-                **{f"{s}_missing_duration_share": data[f"{s}_duration_mean_previous_3h_minutes"].isna().mean() for s in SERVICES},
+                **{f"{s}_target_pickup_sum": int(data[f"{s}_target_pickups"].sum()) for s in services},
+                **{f"{s}_missing_duration_share": data[f"{s}_duration_mean_previous_3h_minutes"].isna().mean() for s in services},
                 "missing_temperature_share": data.temperature_c.isna().mean(),
-                "missing_precipitation_share": data.precipitation_mm.isna().mean()})
+                "missing_precipitation_share": data.precipitation_mm.isna().mean(),
+                "missing_wind_share": data.wind_speed_mps.isna().mean(),
+                "missing_visibility_share": data.visibility_m.isna().mean()})
     finally:
         if writer:
             writer.close()
