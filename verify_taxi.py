@@ -46,7 +46,9 @@ def verify(root):
             assert counts.stack().dropna().ge(0).all()
             expected_total = source.loc[source.service.eq(service) &
                                         source.source_month.eq(metric.month), "retained_pickups"].item()
-            assert int(counts.sum().sum()) == expected_total
+            actual_total = int(np.nansum(counts.to_numpy(), dtype=np.float64))
+            assert actual_total == expected_total, (metric.month, service, actual_total, expected_total)
+            assert actual_total == getattr(metric, f"{service}_target_pickup_sum")
             np.testing.assert_allclose(np.log1p(frame[prefix + "target_pickups"]),
                                        frame[prefix + "target_log1p_pickups"], rtol=1e-6)
             all_counts = pd.concat([lookback[service], counts]) if lookback[service] is not None else counts

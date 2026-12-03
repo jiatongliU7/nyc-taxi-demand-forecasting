@@ -241,7 +241,7 @@ def main():
                 writer = pq.ParquetWriter(output.with_suffix(".tmp"), previous_schema, compression="zstd")
             writer.write_table(batch.cast(previous_schema))
             verification.append({"month": str(month), "rows": len(data),
-                **{f"{s}_target_pickup_sum": int(data[f"{s}_target_pickups"].sum()) for s in services},
+                **{f"{s}_target_pickup_sum": int(data[f"{s}_target_pickups"].astype("float64").sum()) for s in services},
                 **{f"{s}_missing_duration_share": data[f"{s}_duration_mean_previous_3h_minutes"].isna().mean() for s in services},
                 "missing_temperature_share": data.temperature_c.isna().mean(),
                 "missing_precipitation_share": data.precipitation_mm.isna().mean(),
