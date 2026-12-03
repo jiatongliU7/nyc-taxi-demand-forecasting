@@ -1,0 +1,45 @@
+name: Build and release TLC data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tlc-data-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Download TLC and NOAA inputs
+        run: |
+          python download.py source --group aux --workers 4
+          python download.py source --group yellow --workers 6
+          python download.py source --group hvfhv --workers 6
+      - name: Build feature table
+        run: python prepare_taxi.py source build --workers 4
+      - name: Verify feature table
+        run: python verify_taxi.py build
+      - name: Compute release checksums
+        working-directory: build
+        run: sha256sum taxi_zone_hour_features.parquet monthly_quality.csv source_quality.csv zone_neighbors.csv > SHA256SUMS.txt
+      - name: Publish verified data
+        run: |
+          gh release create v1.0.0 build/taxi_zone_hour_features.parquet \
+            build/monthly_quality.csv build/source_quality.csv build/zone_neighbors.csv \
+            build/SHA256SUMS.txt --target "$GITHUB_SHA" --title "NYC TLC data and features · 2023–2024" \
+            --notes "Hourly pickup targets and historical features for yellow taxis and high-volume for-hire vehicles in 262 NYC zones. Use 2023 for development and save 2024 for final testing. The feature table passed source-count, timestamp, lag, rolling-window, weather and neighbor checks."
