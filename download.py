@@ -21,35 +21,55 @@ URLS = {
 }
 
 
+def fetch_file(url, target):
+    subprocess.run(["curl", "-fLsS", "--retry", "5", "--retry-all-errors", "--max-time", "240",
+                    url, "-o", str(target)], check=True)
+
+
+def project(source, target, columns):
+    source = pq.ParquetFile(source)
+    schema = source.schema_arrow.empty_table().select(columns).schema
+    with pq.ParquetWriter(target, schema, compression="zstd") as writer:
+        for batch in source.iter_batches(columns=columns, batch_size=500_000):
+            writer.write_batch(batch)
+    if pq.ParquetFile(target).metadata.num_rows != source.metadata.num_rows:
+        raise OSError("Projected row count disagrees with the official source footer")
+
+
+def download_hvfhv(url, partial):
+    columns = ["pickup_datetime", "dropoff_datetime", "PULocationID", "DOLocationID"]
+    for attempt in range(2):
+        try:
+            with fsspec.parquet.open_parquet_file(
+                url, columns=columns, engine="pyarrow", max_gap=64 * 1024,
+                max_block=24 * 1024 * 1024, footer_sample_size=256 * 1024,
+                storage_options={"client_kwargs": {"trust_env": True}},
+            ) as remote:
+                project(remote, partial, columns)
+            return
+        except (OSError, ValueError, TypeError) as error:
+            print(f"Range download attempt {attempt + 1} failed for {partial.name}: {error}", flush=True)
+    # Some CDN responses carry invalid range metadata. Download the full file once,
+    # validate it as Parquet and keep the same four-column projection.
+    full = partial.with_suffix(".full.part")
+    try:
+        fetch_file(url + "?download=1", full)
+        project(full, partial, columns)
+    finally:
+        full.unlink(missing_ok=True)
+
+
 def download(folder, name):
     target = folder / name
     if target.is_file() and target.stat().st_size:
         return
     partial = target.with_suffix(target.suffix + ".part")
     if name.startswith("fhvhv_tripdata"):
-        columns = ["pickup_datetime", "dropoff_datetime", "PULocationID", "DOLocationID"]
-        for attempt in range(3):
-            try:
-                with fsspec.parquet.open_parquet_file(
-                    URLS[name], columns=columns, engine="pyarrow", max_gap=64 * 1024,
-                    max_block=24 * 1024 * 1024,
-                    storage_options={"client_kwargs": {"trust_env": True}},
-                ) as remote:
-                    source = pq.ParquetFile(remote)
-                    with pq.ParquetWriter(partial, source.schema_arrow.empty_table().select(columns).schema,
-                                          compression="zstd") as writer:
-                        for batch in source.iter_batches(columns=columns, batch_size=500_000):
-                            writer.write_batch(batch)
-                break
-            except (OSError, ValueError):
-                if attempt == 2:
-                    raise
+        download_hvfhv(URLS[name], partial)
     else:
-        subprocess.run(["curl", "-fLsS", "--retry", "5", "--retry-all-errors", "--max-time", "240",
-                        URLS[name], "-o", str(partial)], check=True)
+        fetch_file(URLS[name], partial)
     partial.replace(target)
     print(name, target.stat().st_size, flush=True)
-
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
