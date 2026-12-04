@@ -4,7 +4,7 @@ IEOR 4525 data-preparation package. Predict the number of pickups in a New York 
 
 ## Use the prepared table
 
-Download `taxi_zone_hour_features.parquet` from the [v1.0.0 release](https://github.com/jiatongliU7/nyc-taxi-demand-forecasting/releases/tag/v1.0.0). Then open `explore_features.ipynb` in Jupyter or Colab, or read selected columns with `pandas.read_parquet`. The notebook expects the downloaded file in its current directory or at the path you set in its first code cell.
+Find the table download and quality reports in the [data folder](data/). Then open `explore_features.ipynb` in Jupyter or Colab, or read selected columns with `pandas.read_parquet`. The notebook expects the downloaded file in its current directory or at the path you set in its first code cell.
 
 The table covers all eligible TLC zones in NYC's five boroughs, hourly, from January 2023 through December 2024. December 2022 provides lag warm-up. Each row is keyed by `zone_id` and `target_hour_utc`. At time t, predict demand in [t, t+1 hour). A row's target count is the number of valid pickups in that interval. Both service families have separate targets and features in the same row.
 
