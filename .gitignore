@@ -5,3 +5,5 @@ __pycache__/
 *.part
 *.tmp
 *.parquet
+.vscode/settings.json
+.codex/
