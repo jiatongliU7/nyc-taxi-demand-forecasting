@@ -42,6 +42,10 @@ For Task 4, call the fitting function separately for each model and training fol
 
 Evaluation uses only RMSE on log(1 + pickups), excludes missing labels, and requires later evaluation timestamps (`check_future=False` permits explicit in-sample diagnostics). Prediction rows include zone/hour keys, available location/calendar metadata, and actual/predicted log demand and counts. The input-feature section reports the encoded column count, `input_size`, and training `X.shape` for OLS/Lasso; global historical mean has `input_size=0`; zone historical mean uses only `zone_id` (`input_size=1`) as a lookup key. Both baselines remain in the results and comparison chart.
 
+## Feature ablation
+
+The [yellow taxi feature ablation](experiments/feature_ablation/) compares six feature groups across the five 2023 development folds using a fixed Ridge model. The folder contains the executable script, per-fold scores, and summary.
+
 ## Features and assumptions
 
 | Columns | Meaning |
