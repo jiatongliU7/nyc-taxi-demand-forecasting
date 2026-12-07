@@ -1,0 +1,1297 @@
+Service,Model,Feature,Importance
+Yellow taxi,Random Forest,zone_id_3,6.605257386527299e-07
+Yellow taxi,Random Forest,zone_id_4,2.1302457401478344e-05
+Yellow taxi,Random Forest,zone_id_5,4.6826600133178195e-07
+Yellow taxi,Random Forest,zone_id_6,6.176648457672869e-07
+Yellow taxi,Random Forest,zone_id_7,1.3669332591839361e-05
+Yellow taxi,Random Forest,zone_id_8,1.3842733165024777e-07
+Yellow taxi,Random Forest,zone_id_9,1.6507346453706105e-06
+Yellow taxi,Random Forest,zone_id_10,1.5524690633549054e-05
+Yellow taxi,Random Forest,zone_id_11,9.585965417315301e-07
+Yellow taxi,Random Forest,zone_id_12,2.547684973387783e-05
+Yellow taxi,Random Forest,zone_id_13,1.788761006205305e-05
+Yellow taxi,Random Forest,zone_id_14,4.083867765981036e-06
+Yellow taxi,Random Forest,zone_id_15,1.2828069301164124e-06
+Yellow taxi,Random Forest,zone_id_16,1.0561306572476014e-06
+Yellow taxi,Random Forest,zone_id_17,1.0462384339019951e-05
+Yellow taxi,Random Forest,zone_id_18,3.6317044414462384e-06
+Yellow taxi,Random Forest,zone_id_19,1.7299983659789508e-06
+Yellow taxi,Random Forest,zone_id_20,9.630390817372885e-07
+Yellow taxi,Random Forest,zone_id_21,3.3069886966032835e-06
+Yellow taxi,Random Forest,zone_id_22,1.8951163833477586e-06
+Yellow taxi,Random Forest,zone_id_23,2.387640382084582e-06
+Yellow taxi,Random Forest,zone_id_24,3.26815466003748e-06
+Yellow taxi,Random Forest,zone_id_25,1.5025393495488429e-05
+Yellow taxi,Random Forest,zone_id_26,2.47174244897038e-06
+Yellow taxi,Random Forest,zone_id_27,0.0
+Yellow taxi,Random Forest,zone_id_28,6.854123118854627e-06
+Yellow taxi,Random Forest,zone_id_29,4.039148281152253e-06
+Yellow taxi,Random Forest,zone_id_30,3.171845594962541e-08
+Yellow taxi,Random Forest,zone_id_31,7.365150070337916e-07
+Yellow taxi,Random Forest,zone_id_32,2.2674778454913624e-06
+Yellow taxi,Random Forest,zone_id_33,1.2058827489944366e-05
+Yellow taxi,Random Forest,zone_id_34,2.076430186570263e-06
+Yellow taxi,Random Forest,zone_id_35,3.112011871609928e-06
+Yellow taxi,Random Forest,zone_id_36,3.979593865043903e-06
+Yellow taxi,Random Forest,zone_id_37,6.5438936539476044e-06
+Yellow taxi,Random Forest,zone_id_38,1.920883624568037e-06
+Yellow taxi,Random Forest,zone_id_39,6.1652046465094e-06
+Yellow taxi,Random Forest,zone_id_40,9.540761670559936e-06
+Yellow taxi,Random Forest,zone_id_41,4.205584405912457e-06
+Yellow taxi,Random Forest,zone_id_42,7.891905242940578e-06
+Yellow taxi,Random Forest,zone_id_43,3.258302458498482e-06
+Yellow taxi,Random Forest,zone_id_44,6.341511627339674e-07
+Yellow taxi,Random Forest,zone_id_45,5.960537473117428e-06
+Yellow taxi,Random Forest,zone_id_46,1.448960462090011e-07
+Yellow taxi,Random Forest,zone_id_47,2.98384529397334e-06
+Yellow taxi,Random Forest,zone_id_48,6.662889981835426e-07
+Yellow taxi,Random Forest,zone_id_49,6.879074196074616e-06
+Yellow taxi,Random Forest,zone_id_50,4.17248110320109e-06
+Yellow taxi,Random Forest,zone_id_51,1.0185559680584621e-05
+Yellow taxi,Random Forest,zone_id_52,8.921717446866276e-06
+Yellow taxi,Random Forest,zone_id_53,6.377723642790104e-07
+Yellow taxi,Random Forest,zone_id_54,6.071209182132353e-07
+Yellow taxi,Random Forest,zone_id_55,2.3735989121186535e-06
+Yellow taxi,Random Forest,zone_id_56,2.417820727397756e-06
+Yellow taxi,Random Forest,zone_id_57,2.1713082303312757e-07
+Yellow taxi,Random Forest,zone_id_58,4.305624343556905e-08
+Yellow taxi,Random Forest,zone_id_59,2.2769981391572196e-07
+Yellow taxi,Random Forest,zone_id_60,2.2476170868854038e-06
+Yellow taxi,Random Forest,zone_id_61,1.4541651423940869e-05
+Yellow taxi,Random Forest,zone_id_62,2.671792378956307e-06
+Yellow taxi,Random Forest,zone_id_63,1.6742476223808001e-06
+Yellow taxi,Random Forest,zone_id_64,1.1892104050379648e-06
+Yellow taxi,Random Forest,zone_id_65,9.207710370064604e-06
+Yellow taxi,Random Forest,zone_id_66,1.0214905494846654e-05
+Yellow taxi,Random Forest,zone_id_67,1.729164417208539e-06
+Yellow taxi,Random Forest,zone_id_68,1.3429048652508889e-06
+Yellow taxi,Random Forest,zone_id_69,4.259493545251676e-06
+Yellow taxi,Random Forest,zone_id_70,1.4626589220108489e-05
+Yellow taxi,Random Forest,zone_id_71,2.4199577796726174e-06
+Yellow taxi,Random Forest,zone_id_72,3.0247114421514417e-06
+Yellow taxi,Random Forest,zone_id_73,4.1758802155415806e-07
+Yellow taxi,Random Forest,zone_id_74,5.668484426359056e-06
+Yellow taxi,Random Forest,zone_id_75,1.960510816141811e-06
+Yellow taxi,Random Forest,zone_id_76,9.66176184579049e-06
+Yellow taxi,Random Forest,zone_id_77,1.6118545689198241e-06
+Yellow taxi,Random Forest,zone_id_78,4.0376571611780915e-06
+Yellow taxi,Random Forest,zone_id_79,1.3715163861774117e-06
+Yellow taxi,Random Forest,zone_id_80,3.591398869328661e-06
+Yellow taxi,Random Forest,zone_id_81,3.946310986929463e-06
+Yellow taxi,Random Forest,zone_id_82,1.3122616299175312e-05
+Yellow taxi,Random Forest,zone_id_83,1.270580697407918e-06
+Yellow taxi,Random Forest,zone_id_84,0.0
+Yellow taxi,Random Forest,zone_id_85,2.17877024643173e-06
+Yellow taxi,Random Forest,zone_id_86,3.3770742450509104e-06
+Yellow taxi,Random Forest,zone_id_87,2.4759666468461766e-06
+Yellow taxi,Random Forest,zone_id_88,4.9478078490577756e-06
+Yellow taxi,Random Forest,zone_id_89,6.393718016952034e-06
+Yellow taxi,Random Forest,zone_id_90,7.158180020210746e-07
+Yellow taxi,Random Forest,zone_id_91,5.0724151784962255e-06
+Yellow taxi,Random Forest,zone_id_92,6.941331525747422e-06
+Yellow taxi,Random Forest,zone_id_93,4.353377336774388e-06
+Yellow taxi,Random Forest,zone_id_94,1.1461365401409083e-06
+Yellow taxi,Random Forest,zone_id_95,5.97829335954878e-06
+Yellow taxi,Random Forest,zone_id_96,2.1133141585860506e-07
+Yellow taxi,Random Forest,zone_id_97,1.2234242768442627e-05
+Yellow taxi,Random Forest,zone_id_98,1.5348892762561504e-06
+Yellow taxi,Random Forest,zone_id_99,2.7040992870034433e-08
+Yellow taxi,Random Forest,zone_id_100,3.048576054800948e-06
+Yellow taxi,Random Forest,zone_id_101,8.525744864141694e-07
+Yellow taxi,Random Forest,zone_id_102,7.985448279342767e-07
+Yellow taxi,Random Forest,zone_id_103,0.0
+Yellow taxi,Random Forest,zone_id_104,0.0
+Yellow taxi,Random Forest,zone_id_105,2.8274349308426578e-08
+Yellow taxi,Random Forest,zone_id_106,1.881641877880888e-06
+Yellow taxi,Random Forest,zone_id_107,7.352542436250786e-07
+Yellow taxi,Random Forest,zone_id_108,1.2417297381571231e-06
+Yellow taxi,Random Forest,zone_id_109,3.714792720267565e-08
+Yellow taxi,Random Forest,zone_id_110,0.0
+Yellow taxi,Random Forest,zone_id_111,6.323886806043968e-08
+Yellow taxi,Random Forest,zone_id_112,7.5114067363952625e-06
+Yellow taxi,Random Forest,zone_id_113,1.925423799098494e-06
+Yellow taxi,Random Forest,zone_id_114,2.0141824334784726e-06
+Yellow taxi,Random Forest,zone_id_115,5.759103411010049e-08
+Yellow taxi,Random Forest,zone_id_116,1.0012791534605616e-05
+Yellow taxi,Random Forest,zone_id_117,1.5977631673104286e-06
+Yellow taxi,Random Forest,zone_id_118,7.570191347032696e-08
+Yellow taxi,Random Forest,zone_id_119,2.2144278698502683e-06
+Yellow taxi,Random Forest,zone_id_120,2.588716701292282e-07
+Yellow taxi,Random Forest,zone_id_121,3.509195664987547e-06
+Yellow taxi,Random Forest,zone_id_122,9.459800616112171e-07
+Yellow taxi,Random Forest,zone_id_123,1.9562999840041883e-06
+Yellow taxi,Random Forest,zone_id_124,5.514019121920509e-07
+Yellow taxi,Random Forest,zone_id_125,3.6263702844030995e-06
+Yellow taxi,Random Forest,zone_id_126,8.582592451986848e-07
+Yellow taxi,Random Forest,zone_id_127,2.1249603219353107e-06
+Yellow taxi,Random Forest,zone_id_128,6.755076652743012e-07
+Yellow taxi,Random Forest,zone_id_129,9.578649535609593e-06
+Yellow taxi,Random Forest,zone_id_130,1.958196133043269e-05
+Yellow taxi,Random Forest,zone_id_131,2.183542728813339e-06
+Yellow taxi,Random Forest,zone_id_132,1.8710072345787528e-06
+Yellow taxi,Random Forest,zone_id_133,1.1899819455334758e-06
+Yellow taxi,Random Forest,zone_id_134,1.0269072762940995e-05
+Yellow taxi,Random Forest,zone_id_135,3.1312728042472045e-06
+Yellow taxi,Random Forest,zone_id_136,5.476598092308044e-06
+Yellow taxi,Random Forest,zone_id_137,9.673063608996147e-07
+Yellow taxi,Random Forest,zone_id_138,1.0250479990964848e-05
+Yellow taxi,Random Forest,zone_id_139,1.7564623819206078e-06
+Yellow taxi,Random Forest,zone_id_140,1.1877877139185309e-06
+Yellow taxi,Random Forest,zone_id_141,3.121586253704488e-07
+Yellow taxi,Random Forest,zone_id_142,1.58399846983524e-06
+Yellow taxi,Random Forest,zone_id_143,3.895938917702995e-06
+Yellow taxi,Random Forest,zone_id_144,2.534878817016999e-06
+Yellow taxi,Random Forest,zone_id_145,1.1513884275314774e-05
+Yellow taxi,Random Forest,zone_id_146,1.2719510127236351e-05
+Yellow taxi,Random Forest,zone_id_147,1.2668897457187166e-06
+Yellow taxi,Random Forest,zone_id_148,2.2442961515855348e-06
+Yellow taxi,Random Forest,zone_id_149,9.415304245077046e-07
+Yellow taxi,Random Forest,zone_id_150,6.620402129434675e-07
+Yellow taxi,Random Forest,zone_id_151,2.6379989231425285e-06
+Yellow taxi,Random Forest,zone_id_152,8.104721463127774e-06
+Yellow taxi,Random Forest,zone_id_153,7.905655518337803e-07
+Yellow taxi,Random Forest,zone_id_154,1.0322341450632165e-06
+Yellow taxi,Random Forest,zone_id_155,1.8037346669294856e-06
+Yellow taxi,Random Forest,zone_id_156,1.616134062818999e-07
+Yellow taxi,Random Forest,zone_id_157,2.99911551507269e-06
+Yellow taxi,Random Forest,zone_id_158,2.829196339356509e-06
+Yellow taxi,Random Forest,zone_id_159,3.109239913007447e-06
+Yellow taxi,Random Forest,zone_id_160,1.2675088973740679e-06
+Yellow taxi,Random Forest,zone_id_161,1.3596893197354046e-06
+Yellow taxi,Random Forest,zone_id_162,8.096566058794713e-07
+Yellow taxi,Random Forest,zone_id_163,6.257201314340817e-07
+Yellow taxi,Random Forest,zone_id_164,1.3484350376559605e-06
+Yellow taxi,Random Forest,zone_id_165,2.821605444804656e-06
+Yellow taxi,Random Forest,zone_id_166,3.8523285167806e-06
+Yellow taxi,Random Forest,zone_id_167,2.568819538105341e-06
+Yellow taxi,Random Forest,zone_id_168,9.856065447441605e-06
+Yellow taxi,Random Forest,zone_id_169,2.504948080296309e-06
+Yellow taxi,Random Forest,zone_id_170,5.366805423763944e-07
+Yellow taxi,Random Forest,zone_id_171,6.365288945525373e-07
+Yellow taxi,Random Forest,zone_id_172,2.9232196691818222e-08
+Yellow taxi,Random Forest,zone_id_173,1.1580463938861358e-06
+Yellow taxi,Random Forest,zone_id_174,1.97471568132092e-06
+Yellow taxi,Random Forest,zone_id_175,1.1164372134074057e-06
+Yellow taxi,Random Forest,zone_id_176,1.9806196217710256e-09
+Yellow taxi,Random Forest,zone_id_177,3.295589633418765e-06
+Yellow taxi,Random Forest,zone_id_178,5.378786846569995e-07
+Yellow taxi,Random Forest,zone_id_179,8.1202201926226e-06
+Yellow taxi,Random Forest,zone_id_180,7.658801511827117e-07
+Yellow taxi,Random Forest,zone_id_181,7.173879679000764e-06
+Yellow taxi,Random Forest,zone_id_182,4.12799262282831e-06
+Yellow taxi,Random Forest,zone_id_183,3.1170648290537835e-07
+Yellow taxi,Random Forest,zone_id_184,6.08084266901536e-08
+Yellow taxi,Random Forest,zone_id_185,2.3803480449503194e-06
+Yellow taxi,Random Forest,zone_id_186,2.2748516645935296e-06
+Yellow taxi,Random Forest,zone_id_187,6.531658106000941e-09
+Yellow taxi,Random Forest,zone_id_188,1.14560770680116e-05
+Yellow taxi,Random Forest,zone_id_189,4.3730122634884615e-06
+Yellow taxi,Random Forest,zone_id_190,8.790884729318083e-07
+Yellow taxi,Random Forest,zone_id_191,5.108377173849933e-06
+Yellow taxi,Random Forest,zone_id_192,9.329791571648701e-07
+Yellow taxi,Random Forest,zone_id_193,1.381535077647804e-05
+Yellow taxi,Random Forest,zone_id_194,8.774118719907267e-07
+Yellow taxi,Random Forest,zone_id_195,3.5218135931949615e-06
+Yellow taxi,Random Forest,zone_id_196,3.2420285645669915e-06
+Yellow taxi,Random Forest,zone_id_197,4.612458378282213e-06
+Yellow taxi,Random Forest,zone_id_198,2.964569759814506e-06
+Yellow taxi,Random Forest,zone_id_199,5.455002017074963e-09
+Yellow taxi,Random Forest,zone_id_200,7.390818431314087e-07
+Yellow taxi,Random Forest,zone_id_201,7.019403627012893e-07
+Yellow taxi,Random Forest,zone_id_202,7.540049058130419e-07
+Yellow taxi,Random Forest,zone_id_203,2.387245506120802e-06
+Yellow taxi,Random Forest,zone_id_204,0.0
+Yellow taxi,Random Forest,zone_id_205,4.328024262282191e-06
+Yellow taxi,Random Forest,zone_id_206,5.015889908901966e-08
+Yellow taxi,Random Forest,zone_id_207,1.5127608605609073e-05
+Yellow taxi,Random Forest,zone_id_208,1.363466228111637e-06
+Yellow taxi,Random Forest,zone_id_209,7.665396356926094e-06
+Yellow taxi,Random Forest,zone_id_210,1.3726516541321424e-06
+Yellow taxi,Random Forest,zone_id_211,2.051506428398377e-06
+Yellow taxi,Random Forest,zone_id_212,1.2124018583161834e-06
+Yellow taxi,Random Forest,zone_id_213,6.229729656871486e-06
+Yellow taxi,Random Forest,zone_id_214,1.3043890753949694e-06
+Yellow taxi,Random Forest,zone_id_215,4.677352136881888e-06
+Yellow taxi,Random Forest,zone_id_216,5.3518517950520435e-06
+Yellow taxi,Random Forest,zone_id_217,1.02670704487039e-06
+Yellow taxi,Random Forest,zone_id_218,4.623260130876407e-06
+Yellow taxi,Random Forest,zone_id_219,4.480152153412707e-06
+Yellow taxi,Random Forest,zone_id_220,3.5540586297842442e-06
+Yellow taxi,Random Forest,zone_id_221,1.2003263146554272e-08
+Yellow taxi,Random Forest,zone_id_222,1.5089408342712885e-06
+Yellow taxi,Random Forest,zone_id_223,6.604245371848049e-06
+Yellow taxi,Random Forest,zone_id_224,6.5985129710528965e-06
+Yellow taxi,Random Forest,zone_id_225,3.9100437761430006e-06
+Yellow taxi,Random Forest,zone_id_226,1.1533090216344877e-05
+Yellow taxi,Random Forest,zone_id_227,7.527607790801919e-07
+Yellow taxi,Random Forest,zone_id_228,3.7367044936592083e-06
+Yellow taxi,Random Forest,zone_id_229,1.0178636467607009e-06
+Yellow taxi,Random Forest,zone_id_230,8.21770288000227e-07
+Yellow taxi,Random Forest,zone_id_231,8.418857528275978e-07
+Yellow taxi,Random Forest,zone_id_232,9.934404192703524e-06
+Yellow taxi,Random Forest,zone_id_233,8.242198711223756e-07
+Yellow taxi,Random Forest,zone_id_234,1.035848444875111e-06
+Yellow taxi,Random Forest,zone_id_235,3.6852287720326244e-06
+Yellow taxi,Random Forest,zone_id_236,2.2329153042966054e-06
+Yellow taxi,Random Forest,zone_id_237,1.1898599924203013e-06
+Yellow taxi,Random Forest,zone_id_238,8.229161234071718e-07
+Yellow taxi,Random Forest,zone_id_239,6.471311638431819e-07
+Yellow taxi,Random Forest,zone_id_240,1.3866860433834755e-07
+Yellow taxi,Random Forest,zone_id_241,3.1420379082180953e-06
+Yellow taxi,Random Forest,zone_id_242,6.288753011439204e-06
+Yellow taxi,Random Forest,zone_id_243,6.04455276255278e-06
+Yellow taxi,Random Forest,zone_id_244,7.89422939411354e-06
+Yellow taxi,Random Forest,zone_id_245,0.0
+Yellow taxi,Random Forest,zone_id_246,1.3606258201683509e-05
+Yellow taxi,Random Forest,zone_id_247,7.216532849903936e-06
+Yellow taxi,Random Forest,zone_id_248,4.931126326349188e-06
+Yellow taxi,Random Forest,zone_id_249,8.378147617920593e-07
+Yellow taxi,Random Forest,zone_id_250,1.5342441549582549e-06
+Yellow taxi,Random Forest,zone_id_251,2.0292749340597988e-08
+Yellow taxi,Random Forest,zone_id_252,6.75116340003105e-07
+Yellow taxi,Random Forest,zone_id_253,1.9244743443921746e-07
+Yellow taxi,Random Forest,zone_id_254,3.353680693080407e-06
+Yellow taxi,Random Forest,zone_id_255,6.510049307858193e-06
+Yellow taxi,Random Forest,zone_id_256,6.420182351908914e-06
+Yellow taxi,Random Forest,zone_id_257,6.280749878007995e-07
+Yellow taxi,Random Forest,zone_id_258,2.6505030175393754e-06
+Yellow taxi,Random Forest,zone_id_259,1.6887195941660504e-06
+Yellow taxi,Random Forest,zone_id_260,7.113115588718904e-06
+Yellow taxi,Random Forest,zone_id_261,2.36550418978017e-06
+Yellow taxi,Random Forest,zone_id_262,1.4561641134450547e-06
+Yellow taxi,Random Forest,zone_id_263,6.201012128141726e-07
+Yellow taxi,Random Forest,hour_1,0.00015475373820035643
+Yellow taxi,Random Forest,hour_2,0.0001570705919417607
+Yellow taxi,Random Forest,hour_3,0.0001364306771709762
+Yellow taxi,Random Forest,hour_4,5.520413152144726e-05
+Yellow taxi,Random Forest,hour_5,0.00010438936751854682
+Yellow taxi,Random Forest,hour_6,0.0001281363566632014
+Yellow taxi,Random Forest,hour_7,0.00018747075757105937
+Yellow taxi,Random Forest,hour_8,9.040747737767246e-05
+Yellow taxi,Random Forest,hour_9,6.999451273760064e-05
+Yellow taxi,Random Forest,hour_10,5.8464874456245493e-05
+Yellow taxi,Random Forest,hour_11,6.239054049428028e-05
+Yellow taxi,Random Forest,hour_12,6.707242179519003e-05
+Yellow taxi,Random Forest,hour_13,4.234126326973526e-05
+Yellow taxi,Random Forest,hour_14,3.710528518573564e-05
+Yellow taxi,Random Forest,hour_15,3.098064233312137e-05
+Yellow taxi,Random Forest,hour_16,3.360716934657046e-05
+Yellow taxi,Random Forest,hour_17,2.951645045939484e-05
+Yellow taxi,Random Forest,hour_18,2.1057202473922314e-05
+Yellow taxi,Random Forest,hour_19,2.7484232112989046e-05
+Yellow taxi,Random Forest,hour_20,3.52094943818785e-05
+Yellow taxi,Random Forest,hour_21,2.2785427517618555e-05
+Yellow taxi,Random Forest,hour_22,2.7183986147562898e-05
+Yellow taxi,Random Forest,hour_23,4.0165288423760284e-05
+Yellow taxi,Random Forest,day_of_week_1,9.909328884246872e-05
+Yellow taxi,Random Forest,day_of_week_2,9.835690923025438e-05
+Yellow taxi,Random Forest,day_of_week_3,0.0001038118633535098
+Yellow taxi,Random Forest,day_of_week_4,0.00012610457283601374
+Yellow taxi,Random Forest,day_of_week_5,0.00012794974873781795
+Yellow taxi,Random Forest,day_of_week_6,0.0001266825219572569
+Yellow taxi,Random Forest,yellow_pickups_lag_1h,0.6075670833239082
+Yellow taxi,Random Forest,yellow_pickups_lag_2h,0.01714593979803783
+Yellow taxi,Random Forest,yellow_pickups_lag_3h,0.001030482988751599
+Yellow taxi,Random Forest,yellow_pickups_lag_24h,0.11359953734576492
+Yellow taxi,Random Forest,yellow_pickups_lag_168h,0.1802382027456145
+Yellow taxi,Random Forest,yellow_pickups_mean_24h,0.045094990498582455
+Yellow taxi,Random Forest,yellow_pickups_mean_168h,0.01980620534615207
+Yellow taxi,Random Forest,yellow_neighbor_pickups_mean_lag_1h,0.0036831793375352467
+Yellow taxi,Random Forest,yellow_dropoffs_lag_1h,0.0014093339230083469
+Yellow taxi,Random Forest,yellow_dropoffs_previous_3h,0.001412369386982563
+Yellow taxi,Random Forest,yellow_duration_mean_previous_3h_minutes,0.0018844598980465516
+Yellow taxi,Random Forest,temperature_c,0.0013971624106052848
+Yellow taxi,Random Forest,precipitation_mm,0.00013266552068086812
+Yellow taxi,Random Forest,wind_speed_mps,0.0007366269701492773
+Yellow taxi,Random Forest,visibility_m,0.0003421934023731675
+Yellow taxi,Random Forest,month_sin,0.0006779412595809094
+Yellow taxi,Random Forest,month_cos,0.0004915451626965657
+Yellow taxi,Random Forest,yellow_pickups_lag_1h_missing,1.8059481578512059e-09
+Yellow taxi,Random Forest,yellow_pickups_lag_2h_missing,2.3889745589369527e-08
+Yellow taxi,Random Forest,yellow_pickups_lag_3h_missing,0.0
+Yellow taxi,Random Forest,yellow_pickups_lag_24h_missing,0.0
+Yellow taxi,Random Forest,yellow_pickups_lag_168h_missing,3.118391509820744e-07
+Yellow taxi,Random Forest,yellow_pickups_mean_24h_missing,1.3090482533654757e-05
+Yellow taxi,Random Forest,yellow_pickups_mean_168h_missing,1.0662071302528405e-05
+Yellow taxi,Random Forest,yellow_neighbor_pickups_mean_lag_1h_missing,9.016794529176965e-07
+Yellow taxi,Random Forest,yellow_dropoffs_lag_1h_missing,5.440524857313786e-07
+Yellow taxi,Random Forest,yellow_dropoffs_previous_3h_missing,3.5046563920727546e-08
+Yellow taxi,Random Forest,yellow_duration_mean_previous_3h_minutes_missing,2.1705542082849884e-05
+Yellow taxi,Random Forest,temperature_c_missing,3.661689076790584e-08
+Yellow taxi,Random Forest,precipitation_mm_missing,2.2856936478209904e-06
+Yellow taxi,Random Forest,wind_speed_mps_missing,2.978140590486494e-07
+Yellow taxi,Random Forest,visibility_m_missing,0.0
+Yellow taxi,Random Forest,is_federal_holiday,4.952148146238688e-05
+Yellow taxi,Random Forest,precipitation_reported,1.825169934235295e-06
+Yellow taxi,XGBoost,zone_id_3,0.00019045431690756232
+Yellow taxi,XGBoost,zone_id_4,0.0015553791308775544
+Yellow taxi,XGBoost,zone_id_5,0.0
+Yellow taxi,XGBoost,zone_id_6,0.00015162109048105776
+Yellow taxi,XGBoost,zone_id_7,0.0009109582169912755
+Yellow taxi,XGBoost,zone_id_8,0.0
+Yellow taxi,XGBoost,zone_id_9,0.0002463372948113829
+Yellow taxi,XGBoost,zone_id_10,0.0009432483348064125
+Yellow taxi,XGBoost,zone_id_11,0.00022633677872363478
+Yellow taxi,XGBoost,zone_id_12,0.001415467937476933
+Yellow taxi,XGBoost,zone_id_13,0.0016459499020129442
+Yellow taxi,XGBoost,zone_id_14,0.0003588826220948249
+Yellow taxi,XGBoost,zone_id_15,0.0001250465720659122
+Yellow taxi,XGBoost,zone_id_16,0.00010887044481933117
+Yellow taxi,XGBoost,zone_id_17,0.0007144823903217912
+Yellow taxi,XGBoost,zone_id_18,0.0005166255868971348
+Yellow taxi,XGBoost,zone_id_19,0.00025727401953190565
+Yellow taxi,XGBoost,zone_id_20,0.0002136498806066811
+Yellow taxi,XGBoost,zone_id_21,0.00015072607493493706
+Yellow taxi,XGBoost,zone_id_22,0.00025179158546961844
+Yellow taxi,XGBoost,zone_id_23,0.0006151290144771338
+Yellow taxi,XGBoost,zone_id_24,0.0005580499419011176
+Yellow taxi,XGBoost,zone_id_25,0.0007584223640151322
+Yellow taxi,XGBoost,zone_id_26,0.00019469592371024191
+Yellow taxi,XGBoost,zone_id_27,0.0
+Yellow taxi,XGBoost,zone_id_28,0.0008074567303992808
+Yellow taxi,XGBoost,zone_id_29,0.0005400612717494369
+Yellow taxi,XGBoost,zone_id_30,0.0
+Yellow taxi,XGBoost,zone_id_31,0.00016591354506090283
+Yellow taxi,XGBoost,zone_id_32,0.00041972214239649475
+Yellow taxi,XGBoost,zone_id_33,0.0008484492427669466
+Yellow taxi,XGBoost,zone_id_34,0.0006415052921511233
+Yellow taxi,XGBoost,zone_id_35,0.0009123474010266364
+Yellow taxi,XGBoost,zone_id_36,0.0007906685932539403
+Yellow taxi,XGBoost,zone_id_37,0.000717642018571496
+Yellow taxi,XGBoost,zone_id_38,0.00019458800670690835
+Yellow taxi,XGBoost,zone_id_39,0.0006324279820546508
+Yellow taxi,XGBoost,zone_id_40,0.0006534719723276794
+Yellow taxi,XGBoost,zone_id_41,0.0004786863282788545
+Yellow taxi,XGBoost,zone_id_42,0.0006776101072318852
+Yellow taxi,XGBoost,zone_id_43,0.001002375385724008
+Yellow taxi,XGBoost,zone_id_44,0.0
+Yellow taxi,XGBoost,zone_id_45,0.0008675786084495485
+Yellow taxi,XGBoost,zone_id_46,0.0
+Yellow taxi,XGBoost,zone_id_47,0.0002757384500000626
+Yellow taxi,XGBoost,zone_id_48,0.0006127418600954115
+Yellow taxi,XGBoost,zone_id_49,0.0005088336183689535
+Yellow taxi,XGBoost,zone_id_50,0.0005576129769906402
+Yellow taxi,XGBoost,zone_id_51,0.000794079212937504
+Yellow taxi,XGBoost,zone_id_52,0.0008893372141756117
+Yellow taxi,XGBoost,zone_id_53,9.738920925883576e-05
+Yellow taxi,XGBoost,zone_id_54,0.00027159639284946024
+Yellow taxi,XGBoost,zone_id_55,0.00033305687247775495
+Yellow taxi,XGBoost,zone_id_56,0.00026934329071082175
+Yellow taxi,XGBoost,zone_id_57,0.0
+Yellow taxi,XGBoost,zone_id_58,0.0
+Yellow taxi,XGBoost,zone_id_59,0.0
+Yellow taxi,XGBoost,zone_id_60,0.0002208962687291205
+Yellow taxi,XGBoost,zone_id_61,0.0008824524120427668
+Yellow taxi,XGBoost,zone_id_62,0.0004430650733411312
+Yellow taxi,XGBoost,zone_id_63,0.00015058490680530667
+Yellow taxi,XGBoost,zone_id_64,2.8322972411842784e-06
+Yellow taxi,XGBoost,zone_id_65,0.0006785359000787139
+Yellow taxi,XGBoost,zone_id_66,0.0007033763686195016
+Yellow taxi,XGBoost,zone_id_67,0.00032779257162474096
+Yellow taxi,XGBoost,zone_id_68,0.00028066954109817743
+Yellow taxi,XGBoost,zone_id_69,0.00037012953544035554
+Yellow taxi,XGBoost,zone_id_70,0.0010776764247566462
+Yellow taxi,XGBoost,zone_id_71,0.000424645229941234
+Yellow taxi,XGBoost,zone_id_72,0.00035419478081166744
+Yellow taxi,XGBoost,zone_id_73,0.0
+Yellow taxi,XGBoost,zone_id_74,0.000489843892864883
+Yellow taxi,XGBoost,zone_id_75,0.0005535523523576558
+Yellow taxi,XGBoost,zone_id_76,0.0006590333068743348
+Yellow taxi,XGBoost,zone_id_77,0.0003805833694059402
+Yellow taxi,XGBoost,zone_id_78,0.0003455681726336479
+Yellow taxi,XGBoost,zone_id_79,0.00041620584670454264
+Yellow taxi,XGBoost,zone_id_80,0.0007916837930679321
+Yellow taxi,XGBoost,zone_id_81,0.0003567109233699739
+Yellow taxi,XGBoost,zone_id_82,0.0006553008570335805
+Yellow taxi,XGBoost,zone_id_83,0.0003057390567846596
+Yellow taxi,XGBoost,zone_id_84,0.0
+Yellow taxi,XGBoost,zone_id_85,0.0003463440225459635
+Yellow taxi,XGBoost,zone_id_86,0.0004903324879705906
+Yellow taxi,XGBoost,zone_id_87,0.0006251694867387414
+Yellow taxi,XGBoost,zone_id_88,0.0006164218066260219
+Yellow taxi,XGBoost,zone_id_89,0.000444209756096825
+Yellow taxi,XGBoost,zone_id_90,0.00010917721374426037
+Yellow taxi,XGBoost,zone_id_91,0.0006234725005924702
+Yellow taxi,XGBoost,zone_id_92,0.00043711301987059414
+Yellow taxi,XGBoost,zone_id_93,0.0008719480247236788
+Yellow taxi,XGBoost,zone_id_94,3.1801009754417464e-05
+Yellow taxi,XGBoost,zone_id_95,0.0004821209004148841
+Yellow taxi,XGBoost,zone_id_96,0.0
+Yellow taxi,XGBoost,zone_id_97,0.0005889845779165626
+Yellow taxi,XGBoost,zone_id_98,0.000107898136775475
+Yellow taxi,XGBoost,zone_id_99,0.0
+Yellow taxi,XGBoost,zone_id_100,0.0007752033998258412
+Yellow taxi,XGBoost,zone_id_101,8.171138324541971e-05
+Yellow taxi,XGBoost,zone_id_102,0.0
+Yellow taxi,XGBoost,zone_id_103,0.0
+Yellow taxi,XGBoost,zone_id_104,0.0
+Yellow taxi,XGBoost,zone_id_105,0.0
+Yellow taxi,XGBoost,zone_id_106,0.0003429484786465764
+Yellow taxi,XGBoost,zone_id_107,7.367157377302647e-05
+Yellow taxi,XGBoost,zone_id_108,7.885988452471793e-05
+Yellow taxi,XGBoost,zone_id_109,0.0
+Yellow taxi,XGBoost,zone_id_110,0.0
+Yellow taxi,XGBoost,zone_id_111,0.0
+Yellow taxi,XGBoost,zone_id_112,0.0005584759055636823
+Yellow taxi,XGBoost,zone_id_113,0.0006115258438512683
+Yellow taxi,XGBoost,zone_id_114,0.0006654747994616628
+Yellow taxi,XGBoost,zone_id_115,0.0
+Yellow taxi,XGBoost,zone_id_116,0.0006926717469468713
+Yellow taxi,XGBoost,zone_id_117,0.0003570460539776832
+Yellow taxi,XGBoost,zone_id_118,0.0
+Yellow taxi,XGBoost,zone_id_119,0.00043869036016985774
+Yellow taxi,XGBoost,zone_id_120,0.0
+Yellow taxi,XGBoost,zone_id_121,0.0005737538449466228
+Yellow taxi,XGBoost,zone_id_122,0.0001400553301209584
+Yellow taxi,XGBoost,zone_id_123,0.00023727280495222658
+Yellow taxi,XGBoost,zone_id_124,0.00024327225401066244
+Yellow taxi,XGBoost,zone_id_125,0.0005034377099946141
+Yellow taxi,XGBoost,zone_id_126,0.00012452331429813057
+Yellow taxi,XGBoost,zone_id_127,0.0003244698455091566
+Yellow taxi,XGBoost,zone_id_128,0.0
+Yellow taxi,XGBoost,zone_id_129,0.000734764791559428
+Yellow taxi,XGBoost,zone_id_130,0.0008186594350263476
+Yellow taxi,XGBoost,zone_id_131,0.00043586408719420433
+Yellow taxi,XGBoost,zone_id_132,0.0010969549184665084
+Yellow taxi,XGBoost,zone_id_133,0.00024719673092477024
+Yellow taxi,XGBoost,zone_id_134,0.0006365046137943864
+Yellow taxi,XGBoost,zone_id_135,0.000318956736009568
+Yellow taxi,XGBoost,zone_id_136,0.0003949897363781929
+Yellow taxi,XGBoost,zone_id_137,0.00022592360619455576
+Yellow taxi,XGBoost,zone_id_138,0.0017887341091409326
+Yellow taxi,XGBoost,zone_id_139,0.000365063373465091
+Yellow taxi,XGBoost,zone_id_140,0.0003263198595959693
+Yellow taxi,XGBoost,zone_id_141,0.00050257210386917
+Yellow taxi,XGBoost,zone_id_142,0.00031578686321154237
+Yellow taxi,XGBoost,zone_id_143,0.0006693567847833037
+Yellow taxi,XGBoost,zone_id_144,0.0009484943002462387
+Yellow taxi,XGBoost,zone_id_145,0.0006934015545994043
+Yellow taxi,XGBoost,zone_id_146,0.0008652711985632777
+Yellow taxi,XGBoost,zone_id_147,0.000115500450192485
+Yellow taxi,XGBoost,zone_id_148,0.00044341603643260896
+Yellow taxi,XGBoost,zone_id_149,0.00014706983347423375
+Yellow taxi,XGBoost,zone_id_150,6.416440737666562e-05
+Yellow taxi,XGBoost,zone_id_151,0.00043480837484821677
+Yellow taxi,XGBoost,zone_id_152,0.0006609850097447634
+Yellow taxi,XGBoost,zone_id_153,8.93461037776433e-06
+Yellow taxi,XGBoost,zone_id_154,0.0
+Yellow taxi,XGBoost,zone_id_155,0.0004089882713742554
+Yellow taxi,XGBoost,zone_id_156,1.6316058463416994e-05
+Yellow taxi,XGBoost,zone_id_157,0.0004806404758710414
+Yellow taxi,XGBoost,zone_id_158,0.0007312089437618852
+Yellow taxi,XGBoost,zone_id_159,0.0003812073264271021
+Yellow taxi,XGBoost,zone_id_160,0.00011348232510499656
+Yellow taxi,XGBoost,zone_id_161,0.000566893897484988
+Yellow taxi,XGBoost,zone_id_162,0.0003030608349945396
+Yellow taxi,XGBoost,zone_id_163,0.0002763649681583047
+Yellow taxi,XGBoost,zone_id_164,0.00019640517712105066
+Yellow taxi,XGBoost,zone_id_165,0.00037208106368780136
+Yellow taxi,XGBoost,zone_id_166,0.0006434122915379703
+Yellow taxi,XGBoost,zone_id_167,0.0005355049506761134
+Yellow taxi,XGBoost,zone_id_168,0.0004356155695859343
+Yellow taxi,XGBoost,zone_id_169,0.0
+Yellow taxi,XGBoost,zone_id_170,0.00026466630515642464
+Yellow taxi,XGBoost,zone_id_171,0.00027227302780374885
+Yellow taxi,XGBoost,zone_id_172,0.0
+Yellow taxi,XGBoost,zone_id_173,0.00022849140805192292
+Yellow taxi,XGBoost,zone_id_174,0.00034221302485093474
+Yellow taxi,XGBoost,zone_id_175,6.420980207622051e-05
+Yellow taxi,XGBoost,zone_id_176,0.0
+Yellow taxi,XGBoost,zone_id_177,0.00045274989679455757
+Yellow taxi,XGBoost,zone_id_178,7.283391460077837e-05
+Yellow taxi,XGBoost,zone_id_179,0.0005677107255905867
+Yellow taxi,XGBoost,zone_id_180,0.0
+Yellow taxi,XGBoost,zone_id_181,0.0006939754821360111
+Yellow taxi,XGBoost,zone_id_182,0.0006624260568059981
+Yellow taxi,XGBoost,zone_id_183,0.0
+Yellow taxi,XGBoost,zone_id_184,0.0
+Yellow taxi,XGBoost,zone_id_185,0.0004044529050588608
+Yellow taxi,XGBoost,zone_id_186,0.0006073666736483574
+Yellow taxi,XGBoost,zone_id_187,0.0
+Yellow taxi,XGBoost,zone_id_188,0.0006018601707182825
+Yellow taxi,XGBoost,zone_id_189,0.0005851113237440586
+Yellow taxi,XGBoost,zone_id_190,0.0
+Yellow taxi,XGBoost,zone_id_191,0.0005380537477321923
+Yellow taxi,XGBoost,zone_id_192,5.4908548918319866e-05
+Yellow taxi,XGBoost,zone_id_193,0.0009428475168533623
+Yellow taxi,XGBoost,zone_id_194,0.0002982873993460089
+Yellow taxi,XGBoost,zone_id_195,0.0009150167461484671
+Yellow taxi,XGBoost,zone_id_196,0.0003501297615002841
+Yellow taxi,XGBoost,zone_id_197,0.0007140975212678313
+Yellow taxi,XGBoost,zone_id_198,0.0003555205184966326
+Yellow taxi,XGBoost,zone_id_199,0.0
+Yellow taxi,XGBoost,zone_id_200,0.0
+Yellow taxi,XGBoost,zone_id_201,0.0
+Yellow taxi,XGBoost,zone_id_202,0.00033728094422258437
+Yellow taxi,XGBoost,zone_id_203,0.0007820369210094213
+Yellow taxi,XGBoost,zone_id_204,0.0
+Yellow taxi,XGBoost,zone_id_205,0.0004257166583556682
+Yellow taxi,XGBoost,zone_id_206,0.0
+Yellow taxi,XGBoost,zone_id_207,0.0008388760616071522
+Yellow taxi,XGBoost,zone_id_208,0.00018113967962563038
+Yellow taxi,XGBoost,zone_id_209,0.0011666350765153766
+Yellow taxi,XGBoost,zone_id_210,0.0002614477707538754
+Yellow taxi,XGBoost,zone_id_211,0.0005476914811879396
+Yellow taxi,XGBoost,zone_id_212,0.00022687885211780667
+Yellow taxi,XGBoost,zone_id_213,0.0004904126399196684
+Yellow taxi,XGBoost,zone_id_214,0.0006684946711175144
+Yellow taxi,XGBoost,zone_id_215,0.0004993783077225089
+Yellow taxi,XGBoost,zone_id_216,0.0005443634581752121
+Yellow taxi,XGBoost,zone_id_217,0.0001620056718820706
+Yellow taxi,XGBoost,zone_id_218,0.00045661639887839556
+Yellow taxi,XGBoost,zone_id_219,0.00046638576895929873
+Yellow taxi,XGBoost,zone_id_220,0.0003596241003833711
+Yellow taxi,XGBoost,zone_id_221,0.0
+Yellow taxi,XGBoost,zone_id_222,0.000437893730122596
+Yellow taxi,XGBoost,zone_id_223,0.0006056670681573451
+Yellow taxi,XGBoost,zone_id_224,0.0007001778576523066
+Yellow taxi,XGBoost,zone_id_225,0.0002585096808616072
+Yellow taxi,XGBoost,zone_id_226,0.0008242427138611674
+Yellow taxi,XGBoost,zone_id_227,0.00013690472405869514
+Yellow taxi,XGBoost,zone_id_228,0.0006679820362478495
+Yellow taxi,XGBoost,zone_id_229,0.0001974711922230199
+Yellow taxi,XGBoost,zone_id_230,0.0002441895194351673
+Yellow taxi,XGBoost,zone_id_231,0.00021082400053273886
+Yellow taxi,XGBoost,zone_id_232,0.0008843573741614819
+Yellow taxi,XGBoost,zone_id_233,0.00019341229926794767
+Yellow taxi,XGBoost,zone_id_234,0.0007378864684142172
+Yellow taxi,XGBoost,zone_id_235,0.00041987336589954793
+Yellow taxi,XGBoost,zone_id_236,0.0006003614980727434
+Yellow taxi,XGBoost,zone_id_237,0.0004105293483007699
+Yellow taxi,XGBoost,zone_id_238,0.0002741810167208314
+Yellow taxi,XGBoost,zone_id_239,0.0003370207850821316
+Yellow taxi,XGBoost,zone_id_240,0.0
+Yellow taxi,XGBoost,zone_id_241,0.00024113785184454173
+Yellow taxi,XGBoost,zone_id_242,0.0005515102529898286
+Yellow taxi,XGBoost,zone_id_243,0.0005000947276130319
+Yellow taxi,XGBoost,zone_id_244,0.0006532937404699624
+Yellow taxi,XGBoost,zone_id_245,0.0
+Yellow taxi,XGBoost,zone_id_246,0.0016113712918013334
+Yellow taxi,XGBoost,zone_id_247,0.0005732677527703345
+Yellow taxi,XGBoost,zone_id_248,0.0003410393837839365
+Yellow taxi,XGBoost,zone_id_249,0.00033137205173261464
+Yellow taxi,XGBoost,zone_id_250,0.000380844488972798
+Yellow taxi,XGBoost,zone_id_251,0.0
+Yellow taxi,XGBoost,zone_id_252,0.0
+Yellow taxi,XGBoost,zone_id_253,0.0
+Yellow taxi,XGBoost,zone_id_254,0.00040596580947749317
+Yellow taxi,XGBoost,zone_id_255,0.000976721872575581
+Yellow taxi,XGBoost,zone_id_256,0.000704596983268857
+Yellow taxi,XGBoost,zone_id_257,0.00020864927500952035
+Yellow taxi,XGBoost,zone_id_258,0.00015852237993385643
+Yellow taxi,XGBoost,zone_id_259,0.00013736951223108917
+Yellow taxi,XGBoost,zone_id_260,0.0006745540886186063
+Yellow taxi,XGBoost,zone_id_261,0.0005116159445606172
+Yellow taxi,XGBoost,zone_id_262,0.0007023104699328542
+Yellow taxi,XGBoost,zone_id_263,0.00037631666054949164
+Yellow taxi,XGBoost,hour_1,0.002629755297675729
+Yellow taxi,XGBoost,hour_2,0.003012232482433319
+Yellow taxi,XGBoost,hour_3,0.002649688860401511
+Yellow taxi,XGBoost,hour_4,0.0012494295369833708
+Yellow taxi,XGBoost,hour_5,0.0016216321382671595
+Yellow taxi,XGBoost,hour_6,0.0026807235553860664
+Yellow taxi,XGBoost,hour_7,0.0032960735261440277
+Yellow taxi,XGBoost,hour_8,0.0013615465722978115
+Yellow taxi,XGBoost,hour_9,0.0009841761784628034
+Yellow taxi,XGBoost,hour_10,0.0008245781064033508
+Yellow taxi,XGBoost,hour_11,0.0008610160439275205
+Yellow taxi,XGBoost,hour_12,0.0009615978924557567
+Yellow taxi,XGBoost,hour_13,0.0007212637574411929
+Yellow taxi,XGBoost,hour_14,0.0007031065761111677
+Yellow taxi,XGBoost,hour_15,0.0006002582376822829
+Yellow taxi,XGBoost,hour_16,0.000596874684561044
+Yellow taxi,XGBoost,hour_17,0.0005540307029150426
+Yellow taxi,XGBoost,hour_18,0.0006314893253147602
+Yellow taxi,XGBoost,hour_19,0.0005290532717481256
+Yellow taxi,XGBoost,hour_20,0.0008219896117225289
+Yellow taxi,XGBoost,hour_21,0.000750407692976296
+Yellow taxi,XGBoost,hour_22,0.0006761099793948233
+Yellow taxi,XGBoost,hour_23,0.0007309248321689665
+Yellow taxi,XGBoost,day_of_week_1,0.0003627364931162447
+Yellow taxi,XGBoost,day_of_week_2,0.0004332435200922191
+Yellow taxi,XGBoost,day_of_week_3,0.00042364452383480966
+Yellow taxi,XGBoost,day_of_week_4,0.0006129820249043405
+Yellow taxi,XGBoost,day_of_week_5,0.0008676170255057514
+Yellow taxi,XGBoost,day_of_week_6,0.0007631745538674295
+Yellow taxi,XGBoost,yellow_pickups_lag_1h,0.4164435565471649
+Yellow taxi,XGBoost,yellow_pickups_lag_2h,0.007983794435858727
+Yellow taxi,XGBoost,yellow_pickups_lag_3h,0.0012394101358950138
+Yellow taxi,XGBoost,yellow_pickups_lag_24h,0.036506254225969315
+Yellow taxi,XGBoost,yellow_pickups_lag_168h,0.34156903624534607
+Yellow taxi,XGBoost,yellow_pickups_mean_24h,0.03195693716406822
+Yellow taxi,XGBoost,yellow_pickups_mean_168h,0.006305539980530739
+Yellow taxi,XGBoost,yellow_neighbor_pickups_mean_lag_1h,0.0019196011126041412
+Yellow taxi,XGBoost,yellow_dropoffs_lag_1h,0.001941061345860362
+Yellow taxi,XGBoost,yellow_dropoffs_previous_3h,0.0007552864262834191
+Yellow taxi,XGBoost,yellow_duration_mean_previous_3h_minutes,0.0005078724934719503
+Yellow taxi,XGBoost,temperature_c,0.00039091124199330807
+Yellow taxi,XGBoost,precipitation_mm,0.0005570306675508618
+Yellow taxi,XGBoost,wind_speed_mps,0.0003414271923247725
+Yellow taxi,XGBoost,visibility_m,0.0004067391564603895
+Yellow taxi,XGBoost,month_sin,0.0004490215505938977
+Yellow taxi,XGBoost,month_cos,0.0004127422289457172
+Yellow taxi,XGBoost,yellow_pickups_lag_1h_missing,0.0003319107636343688
+Yellow taxi,XGBoost,yellow_pickups_lag_2h_missing,0.0
+Yellow taxi,XGBoost,yellow_pickups_lag_3h_missing,0.0
+Yellow taxi,XGBoost,yellow_pickups_lag_24h_missing,0.0
+Yellow taxi,XGBoost,yellow_pickups_lag_168h_missing,0.0
+Yellow taxi,XGBoost,yellow_pickups_mean_24h_missing,0.003181258449330926
+Yellow taxi,XGBoost,yellow_pickups_mean_168h_missing,0.0009177401079796255
+Yellow taxi,XGBoost,yellow_neighbor_pickups_mean_lag_1h_missing,0.0038716988638043404
+Yellow taxi,XGBoost,yellow_dropoffs_lag_1h_missing,0.00033392428304068744
+Yellow taxi,XGBoost,yellow_dropoffs_previous_3h_missing,0.00033253684523515403
+Yellow taxi,XGBoost,yellow_duration_mean_previous_3h_minutes_missing,0.0003156040620524436
+Yellow taxi,XGBoost,temperature_c_missing,0.0003597714239731431
+Yellow taxi,XGBoost,precipitation_mm_missing,0.00038854690501466393
+Yellow taxi,XGBoost,wind_speed_mps_missing,0.00039511884097009897
+Yellow taxi,XGBoost,visibility_m_missing,0.0
+Yellow taxi,XGBoost,is_federal_holiday,0.0009044192847795784
+Yellow taxi,XGBoost,precipitation_reported,0.00022415789135266095
+HVFHV,Random Forest,zone_id_3,7.338337281474923e-07
+HVFHV,Random Forest,zone_id_4,4.892395217351374e-07
+HVFHV,Random Forest,zone_id_5,4.823935169287363e-06
+HVFHV,Random Forest,zone_id_6,2.8140038071089636e-06
+HVFHV,Random Forest,zone_id_7,1.5111235345363722e-07
+HVFHV,Random Forest,zone_id_8,9.214327962150427e-06
+HVFHV,Random Forest,zone_id_9,2.1428435713124593e-06
+HVFHV,Random Forest,zone_id_10,1.2485719913084967e-07
+HVFHV,Random Forest,zone_id_11,1.703075473404019e-06
+HVFHV,Random Forest,zone_id_12,1.3671718075636384e-05
+HVFHV,Random Forest,zone_id_13,3.345725394424018e-07
+HVFHV,Random Forest,zone_id_14,9.708491214639586e-08
+HVFHV,Random Forest,zone_id_15,3.495769674549136e-06
+HVFHV,Random Forest,zone_id_16,2.723912294176899e-07
+HVFHV,Random Forest,zone_id_17,6.388178597486924e-08
+HVFHV,Random Forest,zone_id_18,1.236619192751418e-07
+HVFHV,Random Forest,zone_id_19,1.4056248791808037e-06
+HVFHV,Random Forest,zone_id_20,1.2985530969107687e-07
+HVFHV,Random Forest,zone_id_21,2.0657728705768614e-07
+HVFHV,Random Forest,zone_id_22,1.5809343110423967e-07
+HVFHV,Random Forest,zone_id_23,4.458419510965941e-07
+HVFHV,Random Forest,zone_id_24,3.3907708077528506e-07
+HVFHV,Random Forest,zone_id_25,1.2783847770423425e-07
+HVFHV,Random Forest,zone_id_26,7.738529511407223e-07
+HVFHV,Random Forest,zone_id_27,1.383288751534195e-05
+HVFHV,Random Forest,zone_id_28,2.892526517460612e-07
+HVFHV,Random Forest,zone_id_29,6.020343485081595e-07
+HVFHV,Random Forest,zone_id_30,7.158359296401412e-06
+HVFHV,Random Forest,zone_id_31,6.064607595057809e-06
+HVFHV,Random Forest,zone_id_32,2.9257200313587085e-07
+HVFHV,Random Forest,zone_id_33,2.5946535144205385e-07
+HVFHV,Random Forest,zone_id_34,5.9722089149895896e-06
+HVFHV,Random Forest,zone_id_35,6.467680837775566e-08
+HVFHV,Random Forest,zone_id_36,1.8597468372514645e-07
+HVFHV,Random Forest,zone_id_37,1.9282998473066805e-07
+HVFHV,Random Forest,zone_id_38,8.616689338870264e-07
+HVFHV,Random Forest,zone_id_39,1.0317823789816588e-07
+HVFHV,Random Forest,zone_id_40,5.107331972547166e-07
+HVFHV,Random Forest,zone_id_41,9.226399135652287e-08
+HVFHV,Random Forest,zone_id_42,5.113024663597008e-07
+HVFHV,Random Forest,zone_id_43,2.71515304805376e-06
+HVFHV,Random Forest,zone_id_44,4.13427261150932e-06
+HVFHV,Random Forest,zone_id_45,2.6802944629482454e-07
+HVFHV,Random Forest,zone_id_46,7.482409304236825e-06
+HVFHV,Random Forest,zone_id_47,1.7374913123856625e-07
+HVFHV,Random Forest,zone_id_48,1.6006036611972035e-07
+HVFHV,Random Forest,zone_id_49,1.567110411226817e-07
+HVFHV,Random Forest,zone_id_50,3.067754626614315e-07
+HVFHV,Random Forest,zone_id_51,1.22997498011665e-07
+HVFHV,Random Forest,zone_id_52,1.855514016195999e-06
+HVFHV,Random Forest,zone_id_53,7.645460880511821e-07
+HVFHV,Random Forest,zone_id_54,7.174239839589581e-06
+HVFHV,Random Forest,zone_id_55,6.464544618715238e-08
+HVFHV,Random Forest,zone_id_56,2.3263617107142796e-07
+HVFHV,Random Forest,zone_id_57,1.5144147721684092e-05
+HVFHV,Random Forest,zone_id_58,6.050752052713379e-06
+HVFHV,Random Forest,zone_id_59,1.6618959699191145e-05
+HVFHV,Random Forest,zone_id_60,3.1255295966228264e-07
+HVFHV,Random Forest,zone_id_61,3.2231190104874933e-07
+HVFHV,Random Forest,zone_id_62,1.657369201031462e-07
+HVFHV,Random Forest,zone_id_63,1.0652908689903723e-07
+HVFHV,Random Forest,zone_id_64,5.21591536656996e-06
+HVFHV,Random Forest,zone_id_65,1.158676017356863e-07
+HVFHV,Random Forest,zone_id_66,3.8241710024645156e-07
+HVFHV,Random Forest,zone_id_67,3.6871760872067034e-07
+HVFHV,Random Forest,zone_id_68,3.233000357583491e-07
+HVFHV,Random Forest,zone_id_69,7.753332975641243e-08
+HVFHV,Random Forest,zone_id_70,2.052823912144367e-07
+HVFHV,Random Forest,zone_id_71,1.368439199745529e-07
+HVFHV,Random Forest,zone_id_72,1.374804671593877e-07
+HVFHV,Random Forest,zone_id_73,1.36402566021672e-06
+HVFHV,Random Forest,zone_id_74,1.048248923350674e-07
+HVFHV,Random Forest,zone_id_75,6.558280935107261e-08
+HVFHV,Random Forest,zone_id_76,2.425583946805473e-07
+HVFHV,Random Forest,zone_id_77,2.78204528973673e-07
+HVFHV,Random Forest,zone_id_78,1.4007655245765252e-07
+HVFHV,Random Forest,zone_id_79,2.238071614942339e-07
+HVFHV,Random Forest,zone_id_80,6.765398322551515e-07
+HVFHV,Random Forest,zone_id_81,1.7960071124772742e-07
+HVFHV,Random Forest,zone_id_82,1.3130965445596786e-07
+HVFHV,Random Forest,zone_id_83,3.9381847229406054e-07
+HVFHV,Random Forest,zone_id_84,2.6791254697425365e-06
+HVFHV,Random Forest,zone_id_85,4.419064295912799e-07
+HVFHV,Random Forest,zone_id_86,3.610270180799938e-07
+HVFHV,Random Forest,zone_id_87,1.1858703855539354e-07
+HVFHV,Random Forest,zone_id_88,6.752376999440943e-07
+HVFHV,Random Forest,zone_id_89,1.1189563968805009e-07
+HVFHV,Random Forest,zone_id_90,9.154233283350285e-08
+HVFHV,Random Forest,zone_id_91,1.0482433922228447e-07
+HVFHV,Random Forest,zone_id_92,6.88190454168239e-08
+HVFHV,Random Forest,zone_id_93,1.8946941221009597e-05
+HVFHV,Random Forest,zone_id_94,2.2894549062968635e-07
+HVFHV,Random Forest,zone_id_95,4.139321882235179e-08
+HVFHV,Random Forest,zone_id_96,1.217317875952542e-05
+HVFHV,Random Forest,zone_id_97,1.8405513610191197e-07
+HVFHV,Random Forest,zone_id_98,2.4757757947810874e-06
+HVFHV,Random Forest,zone_id_99,6.414029272741131e-06
+HVFHV,Random Forest,zone_id_100,1.5496769246254617e-07
+HVFHV,Random Forest,zone_id_101,1.4889574747678391e-06
+HVFHV,Random Forest,zone_id_102,2.7647939475206226e-07
+HVFHV,Random Forest,zone_id_103,2.4179290632620634e-09
+HVFHV,Random Forest,zone_id_104,8.547088345421587e-10
+HVFHV,Random Forest,zone_id_105,5.811972722396663e-08
+HVFHV,Random Forest,zone_id_106,1.0276594657040758e-06
+HVFHV,Random Forest,zone_id_107,8.25272493734129e-08
+HVFHV,Random Forest,zone_id_108,7.47341031189255e-07
+HVFHV,Random Forest,zone_id_109,2.1662362569777885e-06
+HVFHV,Random Forest,zone_id_110,2.740137313994855e-07
+HVFHV,Random Forest,zone_id_111,6.592302667742462e-06
+HVFHV,Random Forest,zone_id_112,1.3759599602439576e-07
+HVFHV,Random Forest,zone_id_113,2.5401460698453584e-07
+HVFHV,Random Forest,zone_id_114,7.731909123544667e-08
+HVFHV,Random Forest,zone_id_115,1.132978614201535e-06
+HVFHV,Random Forest,zone_id_116,1.243986642064896e-07
+HVFHV,Random Forest,zone_id_117,4.0299736594005677e-07
+HVFHV,Random Forest,zone_id_118,3.2048820472745554e-06
+HVFHV,Random Forest,zone_id_119,2.0427108161702593e-07
+HVFHV,Random Forest,zone_id_120,1.4334789342186058e-05
+HVFHV,Random Forest,zone_id_121,4.653744539817038e-07
+HVFHV,Random Forest,zone_id_122,8.390466912750494e-07
+HVFHV,Random Forest,zone_id_123,4.911215591923667e-07
+HVFHV,Random Forest,zone_id_124,6.433423029135714e-07
+HVFHV,Random Forest,zone_id_125,2.3185369488879658e-07
+HVFHV,Random Forest,zone_id_126,1.206341722054762e-07
+HVFHV,Random Forest,zone_id_127,2.1182272638260938e-07
+HVFHV,Random Forest,zone_id_128,7.385691747294069e-06
+HVFHV,Random Forest,zone_id_129,1.0435128785974378e-07
+HVFHV,Random Forest,zone_id_130,8.832371772765625e-08
+HVFHV,Random Forest,zone_id_131,7.934367540281808e-07
+HVFHV,Random Forest,zone_id_132,1.0519203093014109e-06
+HVFHV,Random Forest,zone_id_133,3.088433110008019e-07
+HVFHV,Random Forest,zone_id_134,1.0685400691163196e-07
+HVFHV,Random Forest,zone_id_135,1.7712371362464395e-07
+HVFHV,Random Forest,zone_id_136,3.1024108924593716e-07
+HVFHV,Random Forest,zone_id_137,1.0310865533735691e-07
+HVFHV,Random Forest,zone_id_138,1.1077921922891023e-05
+HVFHV,Random Forest,zone_id_139,2.717150692486792e-07
+HVFHV,Random Forest,zone_id_140,1.6211421581841308e-07
+HVFHV,Random Forest,zone_id_141,1.0363358822236316e-07
+HVFHV,Random Forest,zone_id_142,4.048871889919625e-07
+HVFHV,Random Forest,zone_id_143,4.548204660614992e-07
+HVFHV,Random Forest,zone_id_144,1.3751071304338612e-07
+HVFHV,Random Forest,zone_id_145,2.2066675801437886e-07
+HVFHV,Random Forest,zone_id_146,6.548240520848773e-07
+HVFHV,Random Forest,zone_id_147,5.43249802665156e-07
+HVFHV,Random Forest,zone_id_148,3.506125060980091e-07
+HVFHV,Random Forest,zone_id_149,3.401121765329918e-07
+HVFHV,Random Forest,zone_id_150,1.8866181044062208e-06
+HVFHV,Random Forest,zone_id_151,3.2085973419283686e-07
+HVFHV,Random Forest,zone_id_152,4.354171857235959e-07
+HVFHV,Random Forest,zone_id_153,1.0216478005198716e-06
+HVFHV,Random Forest,zone_id_154,1.177353225258707e-05
+HVFHV,Random Forest,zone_id_155,6.527929090411501e-07
+HVFHV,Random Forest,zone_id_156,5.546534828235006e-07
+HVFHV,Random Forest,zone_id_157,2.0851876752069838e-06
+HVFHV,Random Forest,zone_id_158,4.089937027115216e-07
+HVFHV,Random Forest,zone_id_159,9.110905573230322e-08
+HVFHV,Random Forest,zone_id_160,2.6077751404889304e-07
+HVFHV,Random Forest,zone_id_161,4.5642068905985555e-07
+HVFHV,Random Forest,zone_id_162,4.334386647687406e-07
+HVFHV,Random Forest,zone_id_163,2.404552049512402e-07
+HVFHV,Random Forest,zone_id_164,1.1341957798502436e-07
+HVFHV,Random Forest,zone_id_165,1.8745068980219958e-07
+HVFHV,Random Forest,zone_id_166,1.9119750606833176e-07
+HVFHV,Random Forest,zone_id_167,1.295778719567541e-07
+HVFHV,Random Forest,zone_id_168,1.5205838303847227e-07
+HVFHV,Random Forest,zone_id_169,1.2031578135985727e-07
+HVFHV,Random Forest,zone_id_170,1.1636126318597804e-07
+HVFHV,Random Forest,zone_id_171,5.030561896796942e-07
+HVFHV,Random Forest,zone_id_172,1.7406685461678508e-06
+HVFHV,Random Forest,zone_id_173,1.682126108160454e-07
+HVFHV,Random Forest,zone_id_174,8.42363716831989e-08
+HVFHV,Random Forest,zone_id_175,3.0468333986841625e-06
+HVFHV,Random Forest,zone_id_176,5.442262071580547e-06
+HVFHV,Random Forest,zone_id_177,2.0114907664591793e-07
+HVFHV,Random Forest,zone_id_178,2.7113523792659147e-06
+HVFHV,Random Forest,zone_id_179,2.4446124189183417e-07
+HVFHV,Random Forest,zone_id_180,5.120130369482047e-07
+HVFHV,Random Forest,zone_id_181,2.564476526718593e-07
+HVFHV,Random Forest,zone_id_182,1.382139543774313e-07
+HVFHV,Random Forest,zone_id_183,4.709802750772851e-07
+HVFHV,Random Forest,zone_id_184,1.3282394545536047e-05
+HVFHV,Random Forest,zone_id_185,4.318677229096249e-07
+HVFHV,Random Forest,zone_id_186,4.977738314398955e-07
+HVFHV,Random Forest,zone_id_187,1.509315134207894e-06
+HVFHV,Random Forest,zone_id_188,1.859548493439112e-07
+HVFHV,Random Forest,zone_id_189,1.8310002359584657e-07
+HVFHV,Random Forest,zone_id_190,8.451687164883188e-06
+HVFHV,Random Forest,zone_id_191,2.690342737420368e-07
+HVFHV,Random Forest,zone_id_192,7.280766666766332e-07
+HVFHV,Random Forest,zone_id_193,8.307486334754328e-07
+HVFHV,Random Forest,zone_id_194,2.598140333714146e-05
+HVFHV,Random Forest,zone_id_195,1.2675204115258063e-06
+HVFHV,Random Forest,zone_id_196,2.840571796701403e-07
+HVFHV,Random Forest,zone_id_197,1.501248274104446e-07
+HVFHV,Random Forest,zone_id_198,1.3942528680688197e-07
+HVFHV,Random Forest,zone_id_199,1.0269200840802164e-07
+HVFHV,Random Forest,zone_id_200,8.42837574514055e-07
+HVFHV,Random Forest,zone_id_201,3.6736062445102675e-06
+HVFHV,Random Forest,zone_id_202,2.143188364373775e-06
+HVFHV,Random Forest,zone_id_203,2.4041422714776596e-07
+HVFHV,Random Forest,zone_id_204,5.757221388543039e-06
+HVFHV,Random Forest,zone_id_205,1.5029114924391504e-07
+HVFHV,Random Forest,zone_id_206,3.324772382378874e-07
+HVFHV,Random Forest,zone_id_207,2.5247555162250657e-05
+HVFHV,Random Forest,zone_id_208,2.0366039230000756e-07
+HVFHV,Random Forest,zone_id_209,4.6810396373506535e-07
+HVFHV,Random Forest,zone_id_210,1.976502098713825e-07
+HVFHV,Random Forest,zone_id_211,1.2572614784673302e-07
+HVFHV,Random Forest,zone_id_212,1.735551391775735e-07
+HVFHV,Random Forest,zone_id_213,1.8431965189092509e-07
+HVFHV,Random Forest,zone_id_214,1.376381701405651e-06
+HVFHV,Random Forest,zone_id_215,2.617924000891358e-07
+HVFHV,Random Forest,zone_id_216,1.3842754091137225e-07
+HVFHV,Random Forest,zone_id_217,2.9096627565883362e-06
+HVFHV,Random Forest,zone_id_218,3.348160330220632e-07
+HVFHV,Random Forest,zone_id_219,3.286337729049248e-07
+HVFHV,Random Forest,zone_id_220,1.4559268666920253e-07
+HVFHV,Random Forest,zone_id_221,7.25062520377974e-07
+HVFHV,Random Forest,zone_id_222,1.125390496666665e-06
+HVFHV,Random Forest,zone_id_223,1.1107107988553035e-07
+HVFHV,Random Forest,zone_id_224,7.814824933164625e-07
+HVFHV,Random Forest,zone_id_225,6.76390492126182e-08
+HVFHV,Random Forest,zone_id_226,1.2692747743821453e-07
+HVFHV,Random Forest,zone_id_227,2.021577814787958e-07
+HVFHV,Random Forest,zone_id_228,5.853425256308277e-07
+HVFHV,Random Forest,zone_id_229,1.555934348883807e-07
+HVFHV,Random Forest,zone_id_230,4.308380578934619e-07
+HVFHV,Random Forest,zone_id_231,2.1134740254161467e-07
+HVFHV,Random Forest,zone_id_232,2.922361088467532e-07
+HVFHV,Random Forest,zone_id_233,5.5249837474668727e-08
+HVFHV,Random Forest,zone_id_234,1.032822782179626e-07
+HVFHV,Random Forest,zone_id_235,9.656457184929626e-08
+HVFHV,Random Forest,zone_id_236,1.7652191703943064e-07
+HVFHV,Random Forest,zone_id_237,1.8244780955731336e-07
+HVFHV,Random Forest,zone_id_238,1.4338224013685263e-07
+HVFHV,Random Forest,zone_id_239,1.4612177046210468e-07
+HVFHV,Random Forest,zone_id_240,1.9665969011630543e-06
+HVFHV,Random Forest,zone_id_241,2.6731515651025746e-07
+HVFHV,Random Forest,zone_id_242,1.804897551212498e-07
+HVFHV,Random Forest,zone_id_243,4.3830971497196724e-08
+HVFHV,Random Forest,zone_id_244,1.5866044387950135e-07
+HVFHV,Random Forest,zone_id_245,2.149006002222919e-06
+HVFHV,Random Forest,zone_id_246,3.7444108674558225e-07
+HVFHV,Random Forest,zone_id_247,5.965481833344711e-07
+HVFHV,Random Forest,zone_id_248,1.271119365400121e-07
+HVFHV,Random Forest,zone_id_249,2.5022216799226564e-07
+HVFHV,Random Forest,zone_id_250,4.256522908630609e-07
+HVFHV,Random Forest,zone_id_251,2.1041969206945704e-06
+HVFHV,Random Forest,zone_id_252,9.00920457753279e-07
+HVFHV,Random Forest,zone_id_253,1.3418953848016576e-05
+HVFHV,Random Forest,zone_id_254,1.7743742166652329e-07
+HVFHV,Random Forest,zone_id_255,1.0959992002540141e-07
+HVFHV,Random Forest,zone_id_256,7.133996427558442e-08
+HVFHV,Random Forest,zone_id_257,1.0980426042589298e-06
+HVFHV,Random Forest,zone_id_258,2.151113509657962e-07
+HVFHV,Random Forest,zone_id_259,2.625419213443812e-07
+HVFHV,Random Forest,zone_id_260,3.2554465462860415e-07
+HVFHV,Random Forest,zone_id_261,2.199598661100883e-07
+HVFHV,Random Forest,zone_id_262,2.8693956412673943e-07
+HVFHV,Random Forest,zone_id_263,9.553655447414643e-08
+HVFHV,Random Forest,hour_1,0.00037466998114783187
+HVFHV,Random Forest,hour_2,0.0003104929619389095
+HVFHV,Random Forest,hour_3,0.00013837040862131074
+HVFHV,Random Forest,hour_4,5.72846834407778e-05
+HVFHV,Random Forest,hour_5,4.9180785285644623e-05
+HVFHV,Random Forest,hour_6,0.00010604823181105505
+HVFHV,Random Forest,hour_7,0.00022285437261437293
+HVFHV,Random Forest,hour_8,0.00011745494483553798
+HVFHV,Random Forest,hour_9,2.453288110091966e-05
+HVFHV,Random Forest,hour_10,3.0677030210290634e-05
+HVFHV,Random Forest,hour_11,1.4348394707944687e-05
+HVFHV,Random Forest,hour_12,1.7604975841431606e-05
+HVFHV,Random Forest,hour_13,1.7359284082745562e-05
+HVFHV,Random Forest,hour_14,3.127077322746684e-05
+HVFHV,Random Forest,hour_15,1.493043062802085e-05
+HVFHV,Random Forest,hour_16,1.3285538719308072e-05
+HVFHV,Random Forest,hour_17,3.330817352567876e-05
+HVFHV,Random Forest,hour_18,1.9273468970694936e-05
+HVFHV,Random Forest,hour_19,1.807467901576727e-05
+HVFHV,Random Forest,hour_20,2.4525398739168975e-05
+HVFHV,Random Forest,hour_21,2.2728497847774036e-05
+HVFHV,Random Forest,hour_22,3.125331598074091e-05
+HVFHV,Random Forest,hour_23,4.904995567835978e-05
+HVFHV,Random Forest,day_of_week_1,8.777747603619288e-05
+HVFHV,Random Forest,day_of_week_2,8.765968133149461e-05
+HVFHV,Random Forest,day_of_week_3,8.261418197280247e-05
+HVFHV,Random Forest,day_of_week_4,0.00010154462663000406
+HVFHV,Random Forest,day_of_week_5,0.00012507426240214412
+HVFHV,Random Forest,day_of_week_6,0.00014533544670639748
+HVFHV,Random Forest,hvfhv_pickups_lag_1h,0.23146125950713137
+HVFHV,Random Forest,hvfhv_pickups_lag_2h,0.012922085193013261
+HVFHV,Random Forest,hvfhv_pickups_lag_3h,0.0014797123082614112
+HVFHV,Random Forest,hvfhv_pickups_lag_24h,0.08992518580226554
+HVFHV,Random Forest,hvfhv_pickups_lag_168h,0.6237651457511906
+HVFHV,Random Forest,hvfhv_pickups_mean_24h,0.007222246341158638
+HVFHV,Random Forest,hvfhv_pickups_mean_168h,0.0031415023769352586
+HVFHV,Random Forest,hvfhv_neighbor_pickups_mean_lag_1h,0.00151468339938451
+HVFHV,Random Forest,hvfhv_dropoffs_lag_1h,0.011977969740837027
+HVFHV,Random Forest,hvfhv_dropoffs_previous_3h,0.009452872660340037
+HVFHV,Random Forest,hvfhv_duration_mean_previous_3h_minutes,0.0013454028963152554
+HVFHV,Random Forest,temperature_c,0.0010132582465326948
+HVFHV,Random Forest,precipitation_mm,0.00010184062874091885
+HVFHV,Random Forest,wind_speed_mps,0.0005284782665273042
+HVFHV,Random Forest,visibility_m,0.00028968834308806395
+HVFHV,Random Forest,month_sin,0.00048497999838364845
+HVFHV,Random Forest,month_cos,0.0003693090265751863
+HVFHV,Random Forest,hvfhv_pickups_lag_1h_missing,8.542696350119007e-07
+HVFHV,Random Forest,hvfhv_pickups_lag_2h_missing,1.1187446294744701e-06
+HVFHV,Random Forest,hvfhv_pickups_lag_3h_missing,0.0
+HVFHV,Random Forest,hvfhv_pickups_lag_24h_missing,0.0
+HVFHV,Random Forest,hvfhv_pickups_lag_168h_missing,2.025539772316783e-06
+HVFHV,Random Forest,hvfhv_pickups_mean_24h_missing,9.11256159833627e-07
+HVFHV,Random Forest,hvfhv_pickups_mean_168h_missing,1.6150282898476017e-05
+HVFHV,Random Forest,hvfhv_neighbor_pickups_mean_lag_1h_missing,8.777279990349266e-06
+HVFHV,Random Forest,hvfhv_dropoffs_lag_1h_missing,1.3843391471712597e-06
+HVFHV,Random Forest,hvfhv_dropoffs_previous_3h_missing,7.791681695795186e-08
+HVFHV,Random Forest,hvfhv_duration_mean_previous_3h_minutes_missing,1.3755426976669678e-05
+HVFHV,Random Forest,temperature_c_missing,0.0
+HVFHV,Random Forest,precipitation_mm_missing,4.815048368621208e-07
+HVFHV,Random Forest,wind_speed_mps_missing,0.0
+HVFHV,Random Forest,visibility_m_missing,0.0
+HVFHV,Random Forest,is_federal_holiday,0.0001597584560737887
+HVFHV,Random Forest,precipitation_reported,3.2064376647349517e-07
+HVFHV,XGBoost,zone_id_3,0.0006044768379069865
+HVFHV,XGBoost,zone_id_4,0.0
+HVFHV,XGBoost,zone_id_5,0.0012444877065718174
+HVFHV,XGBoost,zone_id_6,0.0004727947525680065
+HVFHV,XGBoost,zone_id_7,0.0003370099875610322
+HVFHV,XGBoost,zone_id_8,0.0006678624777123332
+HVFHV,XGBoost,zone_id_9,0.0007998555083759129
+HVFHV,XGBoost,zone_id_10,0.000593007483985275
+HVFHV,XGBoost,zone_id_11,0.0008051713230088353
+HVFHV,XGBoost,zone_id_12,0.0008233510889112949
+HVFHV,XGBoost,zone_id_13,0.0005301572964526713
+HVFHV,XGBoost,zone_id_14,0.0
+HVFHV,XGBoost,zone_id_15,0.0008535537053830922
+HVFHV,XGBoost,zone_id_16,0.0005708947428502142
+HVFHV,XGBoost,zone_id_17,0.00037670606980100274
+HVFHV,XGBoost,zone_id_18,0.0
+HVFHV,XGBoost,zone_id_19,0.0005149554344825447
+HVFHV,XGBoost,zone_id_20,0.0
+HVFHV,XGBoost,zone_id_21,0.0
+HVFHV,XGBoost,zone_id_22,0.0002084446168737486
+HVFHV,XGBoost,zone_id_23,0.0007155552739277482
+HVFHV,XGBoost,zone_id_24,0.0004922485677525401
+HVFHV,XGBoost,zone_id_25,0.00014326350355986506
+HVFHV,XGBoost,zone_id_26,0.000599613122176379
+HVFHV,XGBoost,zone_id_27,0.0008278862806037068
+HVFHV,XGBoost,zone_id_28,0.0005097468383610249
+HVFHV,XGBoost,zone_id_29,0.0009346672450192273
+HVFHV,XGBoost,zone_id_30,0.0007413733983412385
+HVFHV,XGBoost,zone_id_31,0.0006870160577818751
+HVFHV,XGBoost,zone_id_32,0.0
+HVFHV,XGBoost,zone_id_33,0.0009058387950062752
+HVFHV,XGBoost,zone_id_34,0.0012306573335081339
+HVFHV,XGBoost,zone_id_35,0.00020743717323057353
+HVFHV,XGBoost,zone_id_36,0.00012282906391192228
+HVFHV,XGBoost,zone_id_37,0.0001484664826421067
+HVFHV,XGBoost,zone_id_38,0.00045272664283402264
+HVFHV,XGBoost,zone_id_39,0.0001427864917786792
+HVFHV,XGBoost,zone_id_40,0.001134652178734541
+HVFHV,XGBoost,zone_id_41,0.0
+HVFHV,XGBoost,zone_id_42,2.8261603802093305e-05
+HVFHV,XGBoost,zone_id_43,0.0008927956805564463
+HVFHV,XGBoost,zone_id_44,0.0008171272929757833
+HVFHV,XGBoost,zone_id_45,0.0006004964816384017
+HVFHV,XGBoost,zone_id_46,0.0009062315220944583
+HVFHV,XGBoost,zone_id_47,0.0
+HVFHV,XGBoost,zone_id_48,0.0
+HVFHV,XGBoost,zone_id_49,0.0005468628951348364
+HVFHV,XGBoost,zone_id_50,0.0002106877655023709
+HVFHV,XGBoost,zone_id_51,0.0
+HVFHV,XGBoost,zone_id_52,0.0013448643730953336
+HVFHV,XGBoost,zone_id_53,0.0002632243849802762
+HVFHV,XGBoost,zone_id_54,0.0009485917398706079
+HVFHV,XGBoost,zone_id_55,0.0
+HVFHV,XGBoost,zone_id_56,0.0
+HVFHV,XGBoost,zone_id_57,0.0011878162622451782
+HVFHV,XGBoost,zone_id_58,0.0008744857041165233
+HVFHV,XGBoost,zone_id_59,0.000985320657491684
+HVFHV,XGBoost,zone_id_60,0.0
+HVFHV,XGBoost,zone_id_61,0.0004105176485609263
+HVFHV,XGBoost,zone_id_62,0.0
+HVFHV,XGBoost,zone_id_63,0.0
+HVFHV,XGBoost,zone_id_64,0.001120413071475923
+HVFHV,XGBoost,zone_id_65,0.0
+HVFHV,XGBoost,zone_id_66,0.0010015913285315037
+HVFHV,XGBoost,zone_id_67,0.0001471995492465794
+HVFHV,XGBoost,zone_id_68,0.00031295930966734886
+HVFHV,XGBoost,zone_id_69,0.0
+HVFHV,XGBoost,zone_id_70,0.00044981244718655944
+HVFHV,XGBoost,zone_id_71,3.0643263016827404e-05
+HVFHV,XGBoost,zone_id_72,0.00015454352251254022
+HVFHV,XGBoost,zone_id_73,0.00046548660611733794
+HVFHV,XGBoost,zone_id_74,0.00015381888078991324
+HVFHV,XGBoost,zone_id_75,0.00024070771178230643
+HVFHV,XGBoost,zone_id_76,0.00031843961915001273
+HVFHV,XGBoost,zone_id_77,0.00034608831629157066
+HVFHV,XGBoost,zone_id_78,0.0
+HVFHV,XGBoost,zone_id_79,0.0003293828049208969
+HVFHV,XGBoost,zone_id_80,0.0005432864418253303
+HVFHV,XGBoost,zone_id_81,8.036549115786329e-05
+HVFHV,XGBoost,zone_id_82,8.245788922067732e-05
+HVFHV,XGBoost,zone_id_83,0.000511305290274322
+HVFHV,XGBoost,zone_id_84,0.0010280829155817628
+HVFHV,XGBoost,zone_id_85,0.0
+HVFHV,XGBoost,zone_id_86,0.0003940521564800292
+HVFHV,XGBoost,zone_id_87,0.0003157316241413355
+HVFHV,XGBoost,zone_id_88,0.0005100085982121527
+HVFHV,XGBoost,zone_id_89,9.014084207592532e-05
+HVFHV,XGBoost,zone_id_90,0.00011225170601392165
+HVFHV,XGBoost,zone_id_91,0.0
+HVFHV,XGBoost,zone_id_92,0.00031269495957531035
+HVFHV,XGBoost,zone_id_93,0.001165413879789412
+HVFHV,XGBoost,zone_id_94,0.00021979118173476309
+HVFHV,XGBoost,zone_id_95,0.0
+HVFHV,XGBoost,zone_id_96,0.000820792862214148
+HVFHV,XGBoost,zone_id_97,0.0
+HVFHV,XGBoost,zone_id_98,0.000528417993336916
+HVFHV,XGBoost,zone_id_99,0.0005134929087944329
+HVFHV,XGBoost,zone_id_100,0.00037480078754015267
+HVFHV,XGBoost,zone_id_101,0.000955624389462173
+HVFHV,XGBoost,zone_id_102,0.0004139076336286962
+HVFHV,XGBoost,zone_id_103,0.0
+HVFHV,XGBoost,zone_id_104,0.00011011838068952784
+HVFHV,XGBoost,zone_id_105,0.0
+HVFHV,XGBoost,zone_id_106,0.000712200126145035
+HVFHV,XGBoost,zone_id_107,0.0
+HVFHV,XGBoost,zone_id_108,0.0006258431822061539
+HVFHV,XGBoost,zone_id_109,0.0004638854006770998
+HVFHV,XGBoost,zone_id_110,0.00014902859402354807
+HVFHV,XGBoost,zone_id_111,0.0006270807352848351
+HVFHV,XGBoost,zone_id_112,0.0
+HVFHV,XGBoost,zone_id_113,0.0003085313946940005
+HVFHV,XGBoost,zone_id_114,0.0003977533197030425
+HVFHV,XGBoost,zone_id_115,0.0005930453189648688
+HVFHV,XGBoost,zone_id_116,0.0
+HVFHV,XGBoost,zone_id_117,0.0
+HVFHV,XGBoost,zone_id_118,0.0012228722916916013
+HVFHV,XGBoost,zone_id_119,0.0004906952381134033
+HVFHV,XGBoost,zone_id_120,0.0009595066658221185
+HVFHV,XGBoost,zone_id_121,0.0
+HVFHV,XGBoost,zone_id_122,0.00047292333329096437
+HVFHV,XGBoost,zone_id_123,0.0005214205011725426
+HVFHV,XGBoost,zone_id_124,0.0005999204586260021
+HVFHV,XGBoost,zone_id_125,0.0006201791111379862
+HVFHV,XGBoost,zone_id_126,0.00022965697280596942
+HVFHV,XGBoost,zone_id_127,0.0005060801049694419
+HVFHV,XGBoost,zone_id_128,0.0008273685234598815
+HVFHV,XGBoost,zone_id_129,0.0005894076311960816
+HVFHV,XGBoost,zone_id_130,0.0
+HVFHV,XGBoost,zone_id_131,0.0
+HVFHV,XGBoost,zone_id_132,0.0006060443702153862
+HVFHV,XGBoost,zone_id_133,0.00026795166195370257
+HVFHV,XGBoost,zone_id_134,0.00042661241604946554
+HVFHV,XGBoost,zone_id_135,0.0003035904373973608
+HVFHV,XGBoost,zone_id_136,0.0
+HVFHV,XGBoost,zone_id_137,0.00047363375779241323
+HVFHV,XGBoost,zone_id_138,0.0021336169447749853
+HVFHV,XGBoost,zone_id_139,0.0006005825707688928
+HVFHV,XGBoost,zone_id_140,0.0006929015507921576
+HVFHV,XGBoost,zone_id_141,0.0002702407364267856
+HVFHV,XGBoost,zone_id_142,0.00048554499517194927
+HVFHV,XGBoost,zone_id_143,0.0007711391663178802
+HVFHV,XGBoost,zone_id_144,0.0006120217149145901
+HVFHV,XGBoost,zone_id_145,0.00019386602798476815
+HVFHV,XGBoost,zone_id_146,0.0004698568081948906
+HVFHV,XGBoost,zone_id_147,0.0
+HVFHV,XGBoost,zone_id_148,0.00034081231569871306
+HVFHV,XGBoost,zone_id_149,0.0
+HVFHV,XGBoost,zone_id_150,0.0005819410434924066
+HVFHV,XGBoost,zone_id_151,0.000669302826281637
+HVFHV,XGBoost,zone_id_152,0.0003096403379458934
+HVFHV,XGBoost,zone_id_153,0.0011280975304543972
+HVFHV,XGBoost,zone_id_154,0.0008582741720601916
+HVFHV,XGBoost,zone_id_155,0.0005864434642717242
+HVFHV,XGBoost,zone_id_156,0.0006130518158897758
+HVFHV,XGBoost,zone_id_157,0.0009797107195481658
+HVFHV,XGBoost,zone_id_158,0.0005254340940155089
+HVFHV,XGBoost,zone_id_159,7.077633199514821e-05
+HVFHV,XGBoost,zone_id_160,0.0001010065752780065
+HVFHV,XGBoost,zone_id_161,0.0004300452128518373
+HVFHV,XGBoost,zone_id_162,0.0002415584895061329
+HVFHV,XGBoost,zone_id_163,0.00022208644077181816
+HVFHV,XGBoost,zone_id_164,0.00015459302812814713
+HVFHV,XGBoost,zone_id_165,0.0004132069007027894
+HVFHV,XGBoost,zone_id_166,0.0
+HVFHV,XGBoost,zone_id_167,0.00019005162175744772
+HVFHV,XGBoost,zone_id_168,0.0
+HVFHV,XGBoost,zone_id_169,0.0
+HVFHV,XGBoost,zone_id_170,0.0
+HVFHV,XGBoost,zone_id_171,0.0005338595365174115
+HVFHV,XGBoost,zone_id_172,0.0006761382683180273
+HVFHV,XGBoost,zone_id_173,0.0
+HVFHV,XGBoost,zone_id_174,0.0001889902341645211
+HVFHV,XGBoost,zone_id_175,0.0009209371637552977
+HVFHV,XGBoost,zone_id_176,0.0007754722028039396
+HVFHV,XGBoost,zone_id_177,0.0
+HVFHV,XGBoost,zone_id_178,0.0006477647693827748
+HVFHV,XGBoost,zone_id_179,0.0
+HVFHV,XGBoost,zone_id_180,0.0006731628091074526
+HVFHV,XGBoost,zone_id_181,0.00018161172920372337
+HVFHV,XGBoost,zone_id_182,0.0
+HVFHV,XGBoost,zone_id_183,0.00021021066640969366
+HVFHV,XGBoost,zone_id_184,0.0010615374194458127
+HVFHV,XGBoost,zone_id_185,0.000504666066262871
+HVFHV,XGBoost,zone_id_186,0.0004944069660268724
+HVFHV,XGBoost,zone_id_187,0.0004732929228339344
+HVFHV,XGBoost,zone_id_188,0.00019851817341987044
+HVFHV,XGBoost,zone_id_189,0.0005771495052613318
+HVFHV,XGBoost,zone_id_190,0.0011493903584778309
+HVFHV,XGBoost,zone_id_191,0.0006466242484748363
+HVFHV,XGBoost,zone_id_192,0.0010273877996951342
+HVFHV,XGBoost,zone_id_193,0.0003952742263209075
+HVFHV,XGBoost,zone_id_194,0.0011325515806674957
+HVFHV,XGBoost,zone_id_195,0.0006537053268402815
+HVFHV,XGBoost,zone_id_196,0.0004884504014626145
+HVFHV,XGBoost,zone_id_197,0.0007215206860564649
+HVFHV,XGBoost,zone_id_198,0.0
+HVFHV,XGBoost,zone_id_199,0.0
+HVFHV,XGBoost,zone_id_200,0.0006439060089178383
+HVFHV,XGBoost,zone_id_201,0.0006559571484103799
+HVFHV,XGBoost,zone_id_202,0.0007327080238610506
+HVFHV,XGBoost,zone_id_203,0.0008225890924222767
+HVFHV,XGBoost,zone_id_204,0.0006303727859631181
+HVFHV,XGBoost,zone_id_205,5.3764426411362365e-05
+HVFHV,XGBoost,zone_id_206,0.0007668897160328925
+HVFHV,XGBoost,zone_id_207,0.001607571030035615
+HVFHV,XGBoost,zone_id_208,0.0
+HVFHV,XGBoost,zone_id_209,0.0005558168631978333
+HVFHV,XGBoost,zone_id_210,0.0
+HVFHV,XGBoost,zone_id_211,0.0003958690504077822
+HVFHV,XGBoost,zone_id_212,7.533048483310267e-05
+HVFHV,XGBoost,zone_id_213,0.0003127539239358157
+HVFHV,XGBoost,zone_id_214,0.00046698490041308105
+HVFHV,XGBoost,zone_id_215,0.0007221814594231546
+HVFHV,XGBoost,zone_id_216,0.0
+HVFHV,XGBoost,zone_id_217,0.0009025342878885567
+HVFHV,XGBoost,zone_id_218,0.0006367656751535833
+HVFHV,XGBoost,zone_id_219,0.0005606982740573585
+HVFHV,XGBoost,zone_id_220,0.0
+HVFHV,XGBoost,zone_id_221,0.000597576261498034
+HVFHV,XGBoost,zone_id_222,0.00035130459582433105
+HVFHV,XGBoost,zone_id_223,5.324238372850232e-05
+HVFHV,XGBoost,zone_id_224,0.0008537220419384539
+HVFHV,XGBoost,zone_id_225,3.150487464154139e-05
+HVFHV,XGBoost,zone_id_226,0.0001687086041783914
+HVFHV,XGBoost,zone_id_227,0.00022831752721685916
+HVFHV,XGBoost,zone_id_228,0.0
+HVFHV,XGBoost,zone_id_229,0.0
+HVFHV,XGBoost,zone_id_230,0.0001924837561091408
+HVFHV,XGBoost,zone_id_231,6.749090971425176e-05
+HVFHV,XGBoost,zone_id_232,0.0003696229250635952
+HVFHV,XGBoost,zone_id_233,0.0
+HVFHV,XGBoost,zone_id_234,6.341314292512834e-05
+HVFHV,XGBoost,zone_id_235,0.0
+HVFHV,XGBoost,zone_id_236,0.0005702782073058188
+HVFHV,XGBoost,zone_id_237,0.0004221854323986918
+HVFHV,XGBoost,zone_id_238,0.0006591292330995202
+HVFHV,XGBoost,zone_id_239,0.0
+HVFHV,XGBoost,zone_id_240,0.0005666614160872996
+HVFHV,XGBoost,zone_id_241,0.0
+HVFHV,XGBoost,zone_id_242,0.00012283422984182835
+HVFHV,XGBoost,zone_id_243,0.0
+HVFHV,XGBoost,zone_id_244,0.0
+HVFHV,XGBoost,zone_id_245,0.0009098437149077654
+HVFHV,XGBoost,zone_id_246,0.0005507537280209363
+HVFHV,XGBoost,zone_id_247,0.0004981441888958216
+HVFHV,XGBoost,zone_id_248,0.0
+HVFHV,XGBoost,zone_id_249,0.00016422875341959298
+HVFHV,XGBoost,zone_id_250,0.0
+HVFHV,XGBoost,zone_id_251,0.0006619028863497078
+HVFHV,XGBoost,zone_id_252,7.070207357173786e-05
+HVFHV,XGBoost,zone_id_253,0.0008155801915563643
+HVFHV,XGBoost,zone_id_254,0.0
+HVFHV,XGBoost,zone_id_255,0.00016337301349267364
+HVFHV,XGBoost,zone_id_256,0.0
+HVFHV,XGBoost,zone_id_257,0.0006099569727666676
+HVFHV,XGBoost,zone_id_258,0.0
+HVFHV,XGBoost,zone_id_259,0.0
+HVFHV,XGBoost,zone_id_260,0.00029020773945376277
+HVFHV,XGBoost,zone_id_261,0.0005157404812052846
+HVFHV,XGBoost,zone_id_262,0.0008423054241575301
+HVFHV,XGBoost,zone_id_263,6.887105701025575e-05
+HVFHV,XGBoost,hour_1,0.006846982054412365
+HVFHV,XGBoost,hour_2,0.006382030434906483
+HVFHV,XGBoost,hour_3,0.00455047283321619
+HVFHV,XGBoost,hour_4,0.00226018694229424
+HVFHV,XGBoost,hour_5,0.003657163353636861
+HVFHV,XGBoost,hour_6,0.005045275669544935
+HVFHV,XGBoost,hour_7,0.0053357575088739395
+HVFHV,XGBoost,hour_8,0.002803474199026823
+HVFHV,XGBoost,hour_9,0.0016340195434167981
+HVFHV,XGBoost,hour_10,0.0008841275121085346
+HVFHV,XGBoost,hour_11,0.0006330978940241039
+HVFHV,XGBoost,hour_12,0.0010367374634370208
+HVFHV,XGBoost,hour_13,0.0013173379702493548
+HVFHV,XGBoost,hour_14,0.001622773241251707
+HVFHV,XGBoost,hour_15,0.0012263016542419791
+HVFHV,XGBoost,hour_16,0.0009843810694292188
+HVFHV,XGBoost,hour_17,0.0015049605863168836
+HVFHV,XGBoost,hour_18,0.000981678138487041
+HVFHV,XGBoost,hour_19,0.0005515672382898629
+HVFHV,XGBoost,hour_20,0.0006620891508646309
+HVFHV,XGBoost,hour_21,0.0006567307864315808
+HVFHV,XGBoost,hour_22,0.0007700509740971029
+HVFHV,XGBoost,hour_23,0.001175437355414033
+HVFHV,XGBoost,day_of_week_1,0.0005345407407730818
+HVFHV,XGBoost,day_of_week_2,0.0006351993069984019
+HVFHV,XGBoost,day_of_week_3,0.0007156666833907366
+HVFHV,XGBoost,day_of_week_4,0.001031718566082418
+HVFHV,XGBoost,day_of_week_5,0.0013667633756995201
+HVFHV,XGBoost,day_of_week_6,0.0011286388617008924
+HVFHV,XGBoost,hvfhv_pickups_lag_1h,0.20544691383838654
+HVFHV,XGBoost,hvfhv_pickups_lag_2h,0.0066851479932665825
+HVFHV,XGBoost,hvfhv_pickups_lag_3h,0.0014720546314492822
+HVFHV,XGBoost,hvfhv_pickups_lag_24h,0.04800891876220703
+HVFHV,XGBoost,hvfhv_pickups_lag_168h,0.5263187885284424
+HVFHV,XGBoost,hvfhv_pickups_mean_24h,0.006059371400624514
+HVFHV,XGBoost,hvfhv_pickups_mean_168h,0.0010941849322989583
+HVFHV,XGBoost,hvfhv_neighbor_pickups_mean_lag_1h,0.0006617564358748496
+HVFHV,XGBoost,hvfhv_dropoffs_lag_1h,0.004404709208756685
+HVFHV,XGBoost,hvfhv_dropoffs_previous_3h,0.006013962440192699
+HVFHV,XGBoost,hvfhv_duration_mean_previous_3h_minutes,0.0005175711703486741
+HVFHV,XGBoost,temperature_c,0.00048351832083426416
+HVFHV,XGBoost,precipitation_mm,0.0006062606698833406
+HVFHV,XGBoost,wind_speed_mps,0.0003976498846895993
+HVFHV,XGBoost,visibility_m,0.0005668101948685944
+HVFHV,XGBoost,month_sin,0.00044100102968513966
+HVFHV,XGBoost,month_cos,0.0004286881594453007
+HVFHV,XGBoost,hvfhv_pickups_lag_1h_missing,0.0018900770228356123
+HVFHV,XGBoost,hvfhv_pickups_lag_2h_missing,0.0017758161993697286
+HVFHV,XGBoost,hvfhv_pickups_lag_3h_missing,0.0
+HVFHV,XGBoost,hvfhv_pickups_lag_24h_missing,0.0
+HVFHV,XGBoost,hvfhv_pickups_lag_168h_missing,0.0
+HVFHV,XGBoost,hvfhv_pickups_mean_24h_missing,0.001895953668281436
+HVFHV,XGBoost,hvfhv_pickups_mean_168h_missing,0.0012097135186195374
+HVFHV,XGBoost,hvfhv_neighbor_pickups_mean_lag_1h_missing,0.000611711700912565
+HVFHV,XGBoost,hvfhv_dropoffs_lag_1h_missing,0.000525551033206284
+HVFHV,XGBoost,hvfhv_dropoffs_previous_3h_missing,0.0009765553986653686
+HVFHV,XGBoost,hvfhv_duration_mean_previous_3h_minutes_missing,0.012736478820443153
+HVFHV,XGBoost,temperature_c_missing,0.0
+HVFHV,XGBoost,precipitation_mm_missing,0.0004444051592145115
+HVFHV,XGBoost,wind_speed_mps_missing,0.00011365056707290933
+HVFHV,XGBoost,visibility_m_missing,0.0
+HVFHV,XGBoost,is_federal_holiday,0.0017363694496452808
+HVFHV,XGBoost,precipitation_reported,0.0009741266258060932
