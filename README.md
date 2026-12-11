@@ -28,11 +28,15 @@ Install `requirements.txt`, place the data file in `data/`, and run `nyc_cars_pr
 
 1. **Data and features:** feature definitions and 2023 descriptive statistics.
 2. **Historical mean, linear regression and Lasso:** train on 2023, test on 2024; Lasso with seven fixed alphas.
-3. **Random Forest and XGBoost:** 250,000-row training sample, feature importance, and an XGBoost hyperparameter sensitivity experiment (off by default, `RUN_XGB_SENSITIVITY`).
+3. **Random Forest and XGBoost:** 250,000-row training sample, feature importance, and an XGBoost hyperparameter sensitivity experiment controlled by `RUN_XGB_SENSITIVITY`.
 4. **Cross-validation and evaluation:** five expanding-window folds (validation July–November 2023), Lasso alpha selection, MAE/RMSE/MASE, errors by borough, hour, demand level and busy periods, time and memory, accuracy vs. training size, and the final 2024 test.
 5. **Yellow taxi vs. ride-hail:** correlation between the two services, and Lasso/XGBoost with own, own + other, or other-only history (2024 test and the five folds), with breakdowns and feature importance.
 
 Sections 3–5 reuse the setup and function cells of the earlier sections (`FeatureEncoder`, `SPLITS`, `run_model`). The full-data Lasso fits in Sections 2 and 4 need several GB of memory.
+
+The own-service design contains 322 encoded features: 261 zone, 32 time, 5 weather, 11 history, and 13 availability indicators. Section 2 uses `CausalFeatureEncoder`: missing values are carried forward within each zone, and each row is scaled using predictor observations strictly before its timestamp. Sections 3–5 use `FeatureEncoder` with training-period median filling; their linear models retain the fixed training-period standardization. Both encoders represent precipitation availability with `precipitation_reported` and share the prior-hour pickup availability indicator with prior-hour drop-offs.
+
+`fit_baseline_linear_model` fits one selected historical-mean, OLS, or Lasso model. `predict_baseline_linear_model` and `evaluate_baseline_linear_model` reuse the returned model. For a different predictor table, the regression fitting function accepts `feature_history=CausalFeatureHistory(frame)`, including the evaluation rows and their preceding predictor history. The notebook requires scikit-learn 1.7 or later for the configured linear-regression solver tolerance.
 
 ## Features and assumptions
 
