@@ -18,21 +18,43 @@ The table has one row per zone and hour for 262 zones in the five boroughs, Janu
 | `download.py`, `prepare_taxi.py`, `verify_taxi.py` | Rebuild and check the feature table from public data |
 | `.github/workflows/build-data.yml` | Builds the table and publishes the release |
 | `source_manifest.csv` | Official download URLs |
-| `explore_features.ipynb` | Short example of reading the table |
+| `explore_features.ipynb` | Optional short example of reading the table (set `DATA` in its first code cell to `data/taxi_zone_hour_features.parquet`) |
 | `experiments/feature_ablation/` | Yellow taxi feature ablation with Ridge on the five 2023 folds (script, per-fold scores, summary) |
 | `results/task3/` | Saved Random Forest / XGBoost metrics, feature importance and the all-model test comparison |
 
-## Notebook
+## Run the code
 
-Install `requirements.txt`, place the data file in `data/`, and run `nyc_cars_project.ipynb` from the top.
+1. Use Python 3.11 or 3.12 and install the packages:
+
+   ```sh
+   python -m venv .venv
+   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+   On macOS, XGBoost also needs OpenMP: `brew install libomp`.
+2. Download `taxi_zone_hour_features.parquet` (192 MB) from the [v1.0.0 release](https://github.com/jiatongliU7/nyc-taxi-demand-forecasting/releases/tag/v1.0.0) and save it as `data/taxi_zone_hour_features.parquet`.
+3. Open `nyc_cars_project.ipynb` with the repository root as the working directory and run all cells from the top. The notebook reads the data from `data/` relative to the working directory.
+
+A full run takes roughly 1.5 hours on a laptop, mostly for the Random Forest fits. The full-data Lasso fits need about 6 GB of memory, so 16 GB of RAM is recommended. The saved notebook already contains all outputs, so the results can be read without rerunning it.
+
+Optional steps are controlled by flags in the notebook:
+
+| Flag | Default | Effect |
+|---|---|---|
+| `RUN_XGB_SENSITIVITY` | `True` | XGBoost hyperparameter sensitivity (Section 3) |
+| `RUN_SCALING` | `True` | Accuracy, time and memory vs. training-set size (Section 4); the slowest optional step, about 15–20 minutes |
+| `RUN_FEATURE_ABLATION` | `False` | Reruns `experiments/feature_ablation/feature_ablation.py`; the saved ablation results are shown in Section 2 |
+
+## Notebook contents
 
 1. **Data and features:** feature definitions and 2023 descriptive statistics.
-2. **Historical mean, linear regression and Lasso:** train on 2023, test on 2024; Lasso with seven fixed alphas.
-3. **Random Forest and XGBoost:** 250,000-row training sample, feature importance, and an XGBoost hyperparameter sensitivity experiment controlled by `RUN_XGB_SENSITIVITY`.
+2. **Historical mean, linear regression and Lasso:** train on 2023, test on 2024; Lasso with seven fixed alphas; yellow taxi feature ablation with Ridge on the five 2023 folds.
+3. **Random Forest and XGBoost:** 250,000-row training sample, feature importance, and the XGBoost hyperparameter sensitivity experiment.
 4. **Cross-validation and evaluation:** five expanding-window folds (validation July–November 2023), Lasso alpha selection, MAE/RMSE/MASE, errors by borough, hour, demand level and busy periods, time and memory, accuracy vs. training size, and the final 2024 test.
 5. **Yellow taxi vs. ride-hail:** correlation between the two services, and Lasso/XGBoost with own, own + other, or other-only history (2024 test and the five folds), with breakdowns and feature importance.
 
-Sections 3–5 reuse the setup and function cells of the earlier sections (`FeatureEncoder`, `SPLITS`, `run_model`). The full-data Lasso fits in Sections 2 and 4 need several GB of memory.
+Sections 3–5 reuse the setup and function cells of the earlier sections (`FeatureEncoder`, `SPLITS`, `run_model`), so the notebook should be run in order.
 
 The own-service design contains 322 encoded features: 261 zone, 32 time, 5 weather, 11 history, and 13 availability indicators. Section 2 uses `CausalFeatureEncoder`: missing values are carried forward within each zone, and each row is scaled using predictor observations strictly before its timestamp. Sections 3–5 use `FeatureEncoder` with training-period median filling; their linear models retain the fixed training-period standardization. Both encoders represent precipitation availability with `precipitation_reported` and share the prior-hour pickup availability indicator with prior-hour drop-offs.
 
